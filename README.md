@@ -2,6 +2,8 @@
 
 An internet radio player for the terminal that looks like a portable cassette deck: a smoked cassette window between two backlit needle meters, an amber dot-matrix display and a rolling counter, in black or silver with walnut cheeks.
 
+![cassetty playing a station in a wide terminal, with the tuner dial and a speaker on each side](assets/screenshot.png)
+
 It streams. Nothing is saved, recorded or downloaded. You find a station, listen and leave it running in a corner of the screen.
 
 ## What it does
@@ -18,11 +20,25 @@ The left reel shows the buffer, so you can watch a dropout coming. The right ree
 
 ## Install
 
+cassetty runs on macOS and Linux. Windows isn't supported.
+
 You need a Rust toolchain (1.88 or newer). On Linux you also need the ALSA development headers, which is `libasound2-dev` on Debian and Ubuntu and `alsa-lib-devel` on Fedora. PipeWire and PulseAudio both work through ALSA.
 
+Install it straight from GitHub:
+
 ```sh
+cargo install --git https://github.com/krfl/cassetty
+```
+
+Or clone the repository and build it locally:
+
+```sh
+git clone https://github.com/krfl/cassetty
+cd cassetty
 cargo install --path .
 ```
+
+Either way the `cassetty` binary ends up in `~/.cargo/bin`.
 
 ## Use
 
@@ -72,7 +88,9 @@ Station data comes from Radio Browser, which is public domain. cassetty sends a 
 
 SomaFM's terms don't allow third-party apps, so their streams are left out of search results.
 
-AAC decoding uses [rusty_aac](https://crates.io/crates/rusty_aac), a pure Rust decoder written from the ISO specification. Like any AAC implementation it comes with a copyright licence but no patent licence.
+The starter picks are public streams, either listed by the stations themselves or found in Radio Browser. If you run one of them and would rather it wasn't a default, open an issue and I'll take it out.
+
+AAC decoding uses [rusty_aac](https://crates.io/crates/rusty_aac), a pure Rust decoder. Its authors say they wrote it independently from the ISO specification. Like any AAC implementation it comes with a copyright licence but no patent licence.
 
 ## Licence
 
