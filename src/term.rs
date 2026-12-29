@@ -62,7 +62,6 @@ fn parse_osc11(reply: &[u8]) -> Option<bool> {
     Some(lum > 0.5)
 }
 
-#[cfg(unix)]
 fn query_osc11(timeout: Duration) -> Option<bool> {
     use std::fs::OpenOptions;
     use std::io::{Read, Write};
@@ -113,11 +112,6 @@ fn query_osc11(timeout: Duration) -> Option<bool> {
         let _ = crossterm::terminal::disable_raw_mode();
     }
     parse_osc11(&reply)
-}
-
-#[cfg(not(unix))]
-fn query_osc11(_timeout: Duration) -> Option<bool> {
-    None
 }
 
 #[cfg(test)]

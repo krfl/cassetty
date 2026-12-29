@@ -5,6 +5,7 @@ edition = "2024"
 rust-version = "1.88"
 description = "The portable deck renderer for cassetty: cells, colours and widgets, no audio or network"
 license = "MIT OR Apache-2.0"
+repository = "https://github.com/krfl/cassetty"
 
 [dependencies]
 ratatui = "0.30.2"
