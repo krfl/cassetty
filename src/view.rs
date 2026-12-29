@@ -47,6 +47,7 @@ impl Screen {
     pub fn draw(&mut self, f: &mut TermFrame, app: &mut App, dt: f32) {
         let area = f.area();
         let tier = deck::tier_for(area);
+        app.page_rows = deck::find_page_rows(area).max(1);
 
         let key = app.station.as_ref().map_or(String::new(), |s| {
             let info = &app.snapshot.info;

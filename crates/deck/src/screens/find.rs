@@ -1,5 +1,6 @@
 //! Find swaps the deck's face for the search. The window and meters fold
-//! away and a now playing strip keeps what's playing in view.
+//! away and a now playing strip keeps what's playing in view. On a wide
+//! terminal the small layout opens beside the deck instead.
 
 use crate::color::{Rgb, jround};
 use crate::grid::{BOLD, Grid, ITALIC, KEEP, Paint};

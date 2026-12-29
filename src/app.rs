@@ -158,6 +158,9 @@ pub struct App {
     pub nav: Nav,
     pub view: View,
     pub find: FindState,
+    /// Rows find shows at once, set by the view when it draws, so PgUp and
+    /// PgDn move by what's on screen.
+    pub page_rows: usize,
     pub volume_db: f32,
     pub muted: bool,
     pub finish: Finish,
@@ -211,6 +214,7 @@ impl App {
             station: None,
             view: View::Deck,
             find: FindState::new(),
+            page_rows: 10,
             volume_db: state.volume_db.clamp(-60.0, 0.0),
             muted: false,
             finish,
@@ -620,8 +624,8 @@ impl App {
                 }
             }
             KeyCode::Down | KeyCode::Char('j') => self.move_selection(1),
-            KeyCode::PageDown => self.move_selection(10),
-            KeyCode::PageUp => self.find.selected = self.find.selected.saturating_sub(10),
+            KeyCode::PageDown => self.move_selection(self.page_rows.max(1)),
+            KeyCode::PageUp => self.find.selected = self.find.selected.saturating_sub(self.page_rows.max(1)),
             KeyCode::Char('g') => self.find.selected = 0,
             KeyCode::Char('G') => self.find.selected = last,
             KeyCode::Tab | KeyCode::BackTab => {

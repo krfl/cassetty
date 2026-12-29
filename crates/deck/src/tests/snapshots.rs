@@ -271,3 +271,37 @@ fn ascii_look_draws_only_ascii() {
     let deck = warmed(&frame, &frame);
     insta::assert_snapshot!("deck_ascii_100x30", shot(100, 30, |a, b| deck.render(&frame, a, b)));
 }
+
+/// A symbol in station text that the ASCII look redraws loses the variation
+/// selector that followed it.
+#[test]
+fn ascii_look_drops_marks_on_redrawn_symbols() {
+    let demo = Demo::new();
+    let look = Look {
+        unicode: false,
+        ..Look::default()
+    };
+    let mut station = demo.picks[0].clone();
+    station.name = "\u{25b6}\u{fe0f} Play FM".into();
+    let frame = Frame {
+        station: &station,
+        ..demo.frame(Mode::Playing, look)
+    };
+    let deck = warmed(&frame, &frame);
+    let text = shot(100, 30, |a, b| deck.render(&frame, a, b));
+    assert!(text.contains("> Play FM"), "{text}");
+    assert!(!text.contains('\u{fe0f}'));
+}
+
+/// A mini area that hangs off the buffer is laid out in the part that's on it.
+#[test]
+fn mini_fits_the_clipped_area() {
+    let demo = Demo::new();
+    let frame = demo.frame(Mode::Playing, Look::default());
+    let deck = warmed(&frame, &frame);
+    let picks = demo.find_rows(true);
+    let view = demo.find_view(&picks, true, 0);
+    let mut buf = Buffer::empty(Rect::new(0, 0, 40, 2));
+    deck.render_find(&frame, &view, Rect::new(0, 0, 50, 2), &mut buf);
+    assert!(buffer_text(&buf).starts_with("SEEK"));
+}

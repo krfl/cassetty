@@ -294,7 +294,7 @@ impl Deck {
         let Some(deck) = beside(area) else {
             return self.draw_as(frame, area, buf, face_tier(area), draw);
         };
-        self.present(frame, area, buf, deck, |sc| {
+        self.present(frame, area, buf, deck, |sc, area| {
             let (dw, dh) = deck.size(area.width, area.height);
             let mut g = Grid::new(dw + SIDE_W, dh);
             match deck {
@@ -323,7 +323,7 @@ impl Deck {
         tier: Tier,
         draw: impl FnOnce(&mut Grid, &Scene, Tier),
     ) {
-        self.present(frame, area, buf, tier, |sc| {
+        self.present(frame, area, buf, tier, |sc, area| {
             let (w, h) = tier.size(area.width, area.height);
             let mut g = Grid::new(w, h);
             draw(&mut g, sc, tier);
@@ -333,7 +333,14 @@ impl Deck {
 
     /// Clears `area`, builds the grid and copies it in, centred. `tier` is
     /// the deck being drawn, which sets the reel speed.
-    fn present(&self, frame: &Frame, area: Rect, buf: &mut Buffer, tier: Tier, build: impl FnOnce(&Scene) -> Grid) {
+    fn present(
+        &self,
+        frame: &Frame,
+        area: Rect,
+        buf: &mut Buffer,
+        tier: Tier,
+        build: impl FnOnce(&Scene, Rect) -> Grid,
+    ) {
         let area = area.intersection(buf.area);
         // the terminal's own colours around the deck
         for y in area.top()..area.bottom() {
@@ -348,7 +355,8 @@ impl Deck {
             self.tier.set(tier);
         }
         let sc = Scene::new(frame, &self.motion, &self.window, &self.speakers);
-        let mut g = build(&sc);
+        // sized from the part of the area that's on the buffer
+        let mut g = build(&sc, area);
         if !frame.look.unicode {
             g.flatten_to_ascii();
         }

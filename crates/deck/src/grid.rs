@@ -274,12 +274,15 @@ impl Grid {
     /// Redraws every symbol with ASCII, for fonts that lack the blocks and
     /// braille and for terminals that draw them double wide. Pixels become
     /// a space on the blend of their two colours, so pictures lose half
-    /// their rows but keep their shape. Station text is left alone.
+    /// their rows but keep their shape. Letters in station text are left
+    /// alone; its dashes, dots and symbols are redrawn like the deck's own.
     pub fn flatten_to_ascii(&mut self) {
-        for c in &mut self.cells {
+        let mut redrawn = Vec::new();
+        for (i, c) in self.cells.iter_mut().enumerate() {
             if c.ch.is_ascii() || c.ch == WIDE_TAIL {
                 continue;
             }
+            let was = c.ch;
             // how much of the cell the foreground covers, for the block elements
             let cover = match c.ch {
                 '█' => Some(1.0),
@@ -295,6 +298,7 @@ impl Grid {
                     (_, b) => b,
                 };
                 c.ch = ' ';
+                redrawn.push(i);
                 continue;
             }
             c.ch = match c.ch {
@@ -324,6 +328,13 @@ impl Grid {
                 '‖' => '|',
                 other => other,
             };
+            if c.ch != was {
+                redrawn.push(i);
+            }
+        }
+        // a variation selector or mark that followed a redrawn symbol goes with it
+        if !self.extra.is_empty() {
+            self.extra.retain(|(at, _)| !redrawn.contains(at));
         }
     }
 
