@@ -40,7 +40,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       # keep in step with rust-version in Cargo.toml
-      - uses: dtolnay/rust-toolchain@1.88.0
+      - uses: dtolnay/rust-toolchain@1.120.0
       - uses: Swatinem/rust-cache@v2
       - name: Install ALSA headers
         if: runner.os == 'Linux'
