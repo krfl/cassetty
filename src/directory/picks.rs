@@ -182,7 +182,7 @@ const PICKS: &[Pick] = &[
         cc: "GB",
         place: "London",
         language: "English",
-        codec: "MP3",
+        codec: "AAC",
         kbps: 320,
         note: "Jazz, soul and club music from London",
         titles: true,
