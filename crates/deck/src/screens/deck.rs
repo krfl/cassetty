@@ -3,7 +3,7 @@
 use crate::color::jround;
 use crate::grid::{BOLD, Grid, KEEP};
 use crate::parts::{
-    bar, bezel, body, cheeks, counter, counter_compact, draw_window, glass, knob, lamp, lamps_right, lid_meter, silk,
+    self, bar, bezel, body, cheeks, counter_compact, draw_window, glass, knob, lamp, lamps_right, lid_meter, silk,
     tape_label, vu_meter,
 };
 use crate::scene::{
@@ -19,6 +19,17 @@ fn meters(g: &mut Grid, sc: &Scene, xl: i32, xr: i32, y: i32, w: i32, h: i32) {
     let lit = sc.meters_lit();
     vu_meter(g, sc.p, xl, y, w, h, pos[0], "L", peak[0], lit);
     vu_meter(g, sc.p, xr, y, w, h, pos[1], "R", peak[1], lit);
+}
+
+/// The rolling counter, or plain digits in its recess when the look is
+/// ASCII, since the wheels' half block digits don't survive that.
+fn counter(g: &mut Grid, sc: &Scene, x: i32, y: i32) {
+    if sc.f.look.unicode {
+        parts::counter(g, sc.p, x, y, sc.listen, sc.active());
+    } else {
+        g.rect(x, y, 21, 3, sc.p.recess);
+        counter_compact(g, sc.p, x + 5, y + 1, sc.listen);
+    }
 }
 
 fn window(g: &mut Grid, sc: &Scene, x: i32, y: i32, geom: &Geom) {
@@ -51,7 +62,7 @@ pub(crate) fn front_l(g: &mut Grid, sc: &Scene) {
     silk(g, p, 55, 14, "LISTENED", false);
     meters(g, sc, 6, 72, 5, 22, 8);
     vfd(g, sc, 6, 15, 88, 56, 68, false);
-    counter(g, p, 6, 21, sc.listen, sc.active());
+    counter(g, sc, 6, 21);
     silk(g, p, 6, 24, "LISTENING", false);
     // centred between the counter and VOLUME
     transport_tall(g, sc, 31, 21, 7, 1);
@@ -109,7 +120,7 @@ pub(crate) fn deck_xl(g: &mut Grid, sc: &Scene, ox: i32, with_dial: bool) {
     info_row(g, sc, nx, y + 5, w - 4, true);
 
     let y = 26 + d;
-    counter(g, p, ox + 6, y, sc.listen, sc.active());
+    counter(g, sc, ox + 6, y);
     silk(g, p, ox + 6, y + 3, "LISTENING", false);
     // centred between the counter and VOLUME
     transport_tall(g, sc, ox + 35, y, 8, 2);
@@ -220,7 +231,7 @@ pub(crate) fn main_m(g: &mut Grid, sc: &Scene) {
     window(g, sc, 22, 4, &GEOM_M);
     meters(g, sc, 3, 60, 4, 17, 6);
     vfd(g, sc, 3, 11, 74, 48, 55, true);
-    counter(g, p, 3, 17, sc.listen, sc.active());
+    counter(g, sc, 3, 17);
     transport(g, sc, 27, 17, 4, 1, true);
     volume(g, sc, 55, 17);
     knob(g, p, 66, 17, 9, 3, knob_value(sc));

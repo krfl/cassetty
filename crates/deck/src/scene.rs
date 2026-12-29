@@ -436,11 +436,12 @@ pub(crate) fn readouts(g: &mut Grid, sc: &Scene, x: i32, y: i32, compact: bool) 
 }
 
 /// The station name on the dot-matrix display, scrolling a character at a
-/// time when it doesn't fit. A name the font can't spell gets a bold line.
+/// time when it doesn't fit. A name the font can't spell gets a bold line,
+/// and so does every name when the look is ASCII.
 pub(crate) fn name_display(g: &mut Grid, sc: &Scene, x: i32, y: i32, w: i32, fg: Rgb) {
     let vw = big_fit(w);
     let name = &sc.st.name;
-    if needs_fallback(name) {
+    if !sc.f.look.unicode || needs_fallback(name) {
         let s = marquee(name, vw.max(0) as usize, sc.m.name_t, 4.0, 2.0);
         g.put(x, y + 1, &s, fg, KEEP, BOLD);
         return;

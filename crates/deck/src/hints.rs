@@ -1,4 +1,4 @@
-//! The hint lines the page shows under each screen, for the app to pass in
+//! The hint lines to show under each screen, for the app to pass in
 //! [`Frame::hints`](crate::Frame::hints). They're suggestions: the app knows
 //! which keys it has bound.
 

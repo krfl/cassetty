@@ -215,7 +215,7 @@ pub(crate) fn find_l(g: &mut Grid, sc: &Scene, v: &FindView) {
         } else {
             p.amber
         };
-        // the page draws the marker bold only on the picks
+        // the marker is bold only on the picks
         g.put(
             7,
             y,

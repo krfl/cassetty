@@ -182,9 +182,9 @@ pub enum ColorDepth {
 pub struct Look {
     pub finish: Finish,
     pub depth: ColorDepth,
-    /// The terminal draws the deck's symbols at single width. When false the
-    /// keys, lamps, chip and markers use the page's ASCII set; blocks, braille
-    /// and the dot-matrix name don't have one yet.
+    /// The terminal draws the deck's symbols well and at single width. When
+    /// false everything is drawn with ASCII: pictures lose half their rows,
+    /// the needles turn to dots and the name and counter become plain text.
     pub unicode: bool,
 }
 

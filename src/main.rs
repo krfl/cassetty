@@ -58,7 +58,8 @@ fn run_deck() -> Result<()> {
     };
     let player = audio::Player::new()?;
     let app = app::App::new(player, cfg.finish, light);
-    let mut screen = view::Screen::new(term::colour_depth());
+    let ascii = cfg.ascii || std::env::var_os("CASSETTY_ASCII").is_some();
+    let mut screen = view::Screen::new(term::colour_depth(), ascii);
     ui::run(app, |f, app, dt| screen.draw(f, app, dt))
 }
 

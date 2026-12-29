@@ -271,6 +271,62 @@ impl Grid {
         }
     }
 
+    /// Redraws every symbol with ASCII, for fonts that lack the blocks and
+    /// braille and for terminals that draw them double wide. Pixels become
+    /// a space on the blend of their two colours, so pictures lose half
+    /// their rows but keep their shape. Station text is left alone.
+    pub fn flatten_to_ascii(&mut self) {
+        for c in &mut self.cells {
+            if c.ch.is_ascii() || c.ch == WIDE_TAIL {
+                continue;
+            }
+            // how much of the cell the foreground covers, for the block elements
+            let cover = match c.ch {
+                '█' => Some(1.0),
+                '▀' | '▄' => Some(0.5),
+                '▘' | '▝' | '▖' | '▗' => Some(0.25),
+                _ => None,
+            };
+            if let Some(k) = cover {
+                c.bg = match (c.fg, c.bg) {
+                    (Col::C(f), Col::C(b)) => Col::C(b.mix(f, k)),
+                    // on the terminal's own background only a mostly covered cell shows
+                    (f @ Col::C(_), _) if k >= 0.5 => f,
+                    (_, b) => b,
+                };
+                c.ch = ' ';
+                continue;
+            }
+            c.ch = match c.ch {
+                '\u{2800}'..='\u{28ff}' => {
+                    let dots = c.ch as u32 - 0x2800;
+                    // dots 1 2 4 5 are the top half of the cell, 3 6 7 8 the bottom
+                    match (dots & 0x1b != 0, dots & 0xe4 != 0) {
+                        (true, true) => ':',
+                        (true, false) => '\'',
+                        (false, true) => '.',
+                        (false, false) => ' ',
+                    }
+                }
+                '─' | '━' | '═' | '╼' | '╾' | '╌' | '╍' | '–' | '—' => '-',
+                // half columns are bar segments and bezel edges, which read as strokes
+                '│' | '┃' | '║' | '╎' | '╏' | '▌' | '▐' => '|',
+                '\u{2500}'..='\u{257f}' => '+',
+                '·' | '…' => '.',
+                '↑' => '^',
+                '↓' => 'v',
+                '●' => '*',
+                '○' => 'o',
+                '×' => 'x',
+                '▶' | '▸' => '>',
+                '◀' | '«' => '<',
+                '■' => '#',
+                '‖' => '|',
+                other => other,
+            };
+        }
+    }
+
     /// Darkens everything already drawn, for the keys overlay.
     pub fn dim_all(&mut self, k: f64) {
         let black = Col::C(Rgb(0, 0, 0));

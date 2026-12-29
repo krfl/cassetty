@@ -295,7 +295,7 @@ mod tests {
 
     #[test]
     fn mix_rounds_like_the_mockup() {
-        // mix('#f3d8a2', '#a87a3e', 0.5) in the page gives #cea970
+        // mix('#f3d8a2', '#a87a3e', 0.5) in the mockup gives #cea970
         assert_eq!(BLACK.face.mix(BLACK.face_edge, 0.5), Rgb::hex(0xcea970));
     }
 

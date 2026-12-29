@@ -20,6 +20,7 @@ const FULL_HINT_LAUNCHES: u32 = 5;
 pub struct Screen {
     deck: deck::Deck,
     depth: Depth,
+    ascii: bool,
     started: Instant,
     /// The deck's copy of the playing station, rebuilt when it changes.
     station: (String, deck::Station),
@@ -30,10 +31,11 @@ pub struct Screen {
 }
 
 impl Screen {
-    pub fn new(depth: Depth) -> Screen {
+    pub fn new(depth: Depth, ascii: bool) -> Screen {
         Screen {
             deck: deck::Deck::new(),
             depth,
+            ascii,
             started: Instant::now(),
             station: (String::new(), deck::Station::default()),
             rows: (u64::MAX, Vec::new()),
@@ -147,7 +149,7 @@ impl Screen {
                 Depth::TrueColor => deck::ColorDepth::TrueColor,
                 Depth::Ansi256 => deck::ColorDepth::Ansi256,
             },
-            unicode: std::env::var_os("CASSETTY_ASCII").is_none(),
+            unicode: !self.ascii,
         };
         let hints = match (&app.view, tier) {
             (View::Find, _) if deck::face_tier(area) <= deck::Tier::Pane => deck::hints::FIND_PANE,

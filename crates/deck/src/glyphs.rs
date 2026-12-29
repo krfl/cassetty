@@ -1,11 +1,9 @@
-//! The deck's symbols, with the page's ASCII set beside them for fonts that
-//! draw them badly and for East Asian locales where they come out double
-//! wide.
+//! The deck's symbols, with an ASCII set beside them for fonts that draw
+//! them badly and for East Asian locales where they come out double wide.
 //!
-//! TODO: the ASCII set covers the symbols below. The block elements, the
-//! braille needles and knob, the dot-matrix name, the lid meter's rules and
-//! the `·` and `…` inside text still draw as Unicode. Those need their own
-//! ASCII design (the page suggests the lid meter in place of the needles).
+//! These are the symbols with an ASCII form of their own. Everything else,
+//! the blocks, braille and box lines, is redrawn by `Grid::flatten_to_ascii` after
+//! the screen is built.
 
 pub(crate) struct Glyphs {
     pub rewind: &'static str,

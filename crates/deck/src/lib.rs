@@ -348,7 +348,10 @@ impl Deck {
             self.tier.set(tier);
         }
         let sc = Scene::new(frame, &self.motion, &self.window, &self.speakers);
-        let g = build(&sc);
+        let mut g = build(&sc);
+        if !frame.look.unicode {
+            g.flatten_to_ascii();
+        }
         let ox = area.x as i32 + (area.width as i32 - g.w) / 2;
         let oy = area.y as i32 + (area.height as i32 - g.h) / 2;
         g.blit(buf, ox, oy, area, sc.quant, &mut self.colors.borrow_mut());

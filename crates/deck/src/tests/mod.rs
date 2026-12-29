@@ -1,5 +1,6 @@
-//! Tests against the design page. The goldens in `tests/golden` are the
-//! page's own engine rendered in Node at fixed times with motion frozen; each
+//! Tests against the design page, the HTML mockup the deck was built from.
+//! The page isn't kept in this repository. The goldens in `tests/golden` are
+//! its engine rendered in Node at fixed times with motion frozen; each
 //! test rebuilds the same moment as a Frame plus motion state and compares
 //! every cell: character, both colours and attributes.
 

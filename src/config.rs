@@ -26,6 +26,9 @@ pub enum FinishSetting {
 #[serde(default)]
 pub struct Config {
     pub finish: FinishSetting,
+    /// Draw with ASCII only, for fonts and terminals that get the blocks
+    /// and braille wrong.
+    pub ascii: bool,
 }
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
@@ -123,6 +126,9 @@ mod tests {
         assert_eq!(c.finish, FinishSetting::Silver);
         let c: Config = toml::from_str("").unwrap();
         assert_eq!(c.finish, FinishSetting::Auto);
+        assert!(!c.ascii);
+        let c: Config = toml::from_str("ascii = true").unwrap();
+        assert!(c.ascii);
         assert!(toml::from_str::<Config>("finish = \"gold\"").is_err());
     }
 

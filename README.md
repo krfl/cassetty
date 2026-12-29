@@ -14,7 +14,7 @@ It streams. Nothing is saved, recorded or downloaded. You find a station, listen
 - Draws real VU meters from the audio it plays, with proper needle ballistics. Their lamps go out when the deck is paused or stopped, or the stream has failed or lost its link.
 - Reconnects quietly when a stream drops. With a few seconds in the buffer you usually won't hear it.
 - Remembers the last station and the volume, and resumes on the next launch.
-- Makes use of a big terminal. From 184 by 35 the deck gets a tuner dial with the stations either side of this one, and a speaker on each side with cones that move with the music.
+- Makes use of a big terminal. From 184 by 35 the deck gets a tuner dial with the stations either side of this one, and a speaker on each side with cones that move with the music. In a terminal of 162 by 30 or larger, find and the station sheet open beside the deck instead of taking its place.
 
 The left reel shows the buffer, so you can watch a dropout coming. The right reel fills with your time on the station, which is also what the counter shows.
 
@@ -76,9 +76,12 @@ In find, `tab` changes between the starter picks and searching by name, tag or c
 
 ```toml
 finish = "auto"    # "auto", "black" or "silver"
+ascii = false      # true draws the deck with ASCII characters only
 ```
 
 With `auto` the finish follows your terminal: silver on a light background and black on a dark one. Truecolor is used when `COLORTERM` says `truecolor` or `24bit`, and 256 colours otherwise.
+
+The deck is drawn with block, braille and box characters. If your font lacks them, or your terminal draws them double wide as some do in East Asian locales, set `ascii = true` or start cassetty with `CASSETTY_ASCII=1`. You get a coarser picture, dotted needles and plain digits, but everything lines up.
 
 The last station and volume are kept in `~/.local/state/cassetty/state.json`.
 

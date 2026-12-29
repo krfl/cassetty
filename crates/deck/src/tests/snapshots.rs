@@ -226,3 +226,48 @@ fn beside_the_deck() {
         assert_eq!(find_page_rows(at(w, h)), crate::screens::find::ROWS_S, "{w}x{h}");
     }
 }
+
+/// With the ASCII look nothing but ASCII reaches the terminal, apart from
+/// letters in the stations' own text.
+#[test]
+fn ascii_look_draws_only_ascii() {
+    let demo = Demo::new();
+    let look = Look {
+        unicode: false,
+        ..Look::default()
+    };
+    let picks = demo.find_rows(true);
+    let jazz = demo.find_rows(false);
+    let sheet = demo.sheet();
+    for mode in [
+        Mode::Playing,
+        Mode::Lost,
+        Mode::Junk,
+        Mode::Buffering,
+        Mode::Rewinding,
+        Mode::Failed,
+    ] {
+        let frame = demo.frame(mode, look);
+        let deck = warmed(&frame, &frame);
+        for (w, h) in SIZES.into_iter().chain([(162, 30)]) {
+            let screens = [
+                shot(w, h, |a, b| deck.render(&frame, a, b)),
+                shot(w, h, |a, b| {
+                    deck.render_find(&frame, &demo.find_view(&picks, true, 3), a, b)
+                }),
+                shot(w, h, |a, b| {
+                    deck.render_find(&frame, &demo.find_view(&jazz, false, 2), a, b)
+                }),
+                shot(w, h, |a, b| deck.render_sheet(&frame, &sheet, a, b)),
+                shot(w, h, |a, b| deck.render_keys(&frame, a, b)),
+            ];
+            for (k, text) in screens.iter().enumerate() {
+                let odd: String = text.chars().filter(|c| !c.is_ascii() && !c.is_alphabetic()).collect();
+                assert!(odd.is_empty(), "{mode:?} screen {k} at {w}x{h} drew {odd:?}");
+            }
+        }
+    }
+    let frame = demo.frame(Mode::Playing, look);
+    let deck = warmed(&frame, &frame);
+    insta::assert_snapshot!("deck_ascii_100x30", shot(100, 30, |a, b| deck.render(&frame, a, b)));
+}
