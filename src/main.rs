@@ -58,9 +58,20 @@ fn run_deck() -> Result<()> {
     };
     let player = audio::Player::new()?;
     let app = app::App::new(player, cfg.finish, light);
-    let ascii = cfg.ascii || std::env::var_os("CASSETTY_ASCII").is_some();
+    let ascii = cfg.ascii || env_on(std::env::var("CASSETTY_ASCII").ok().as_deref());
     let mut screen = view::Screen::new(term::colour_depth(), ascii);
     ui::run(app, |f, app, dt| screen.draw(f, app, dt))
+}
+
+/// An environment switch is on when it's set to anything but nothing, 0,
+/// false, no or off.
+fn env_on(value: Option<&str>) -> bool {
+    value.is_some_and(|v| {
+        !matches!(
+            v.trim().to_ascii_lowercase().as_str(),
+            "" | "0" | "false" | "no" | "off"
+        )
+    })
 }
 
 fn play_headless(url: &str, secs: u64, volume: f32) -> Result<()> {
@@ -97,4 +108,20 @@ fn play_headless(url: &str, secs: u64, volume: f32) -> Result<()> {
         }
     }
     Ok(())
+}
+
+#[cfg(test)]
+mod tests {
+    use super::env_on;
+
+    #[test]
+    fn reads_environment_switches() {
+        for on in ["1", "true", "yes", "anything"] {
+            assert!(env_on(Some(on)), "{on}");
+        }
+        for off in ["", "0", "false", "No", " off "] {
+            assert!(!env_on(Some(off)), "{off:?}");
+        }
+        assert!(!env_on(None));
+    }
 }
