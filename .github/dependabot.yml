@@ -1,0 +1,15 @@
+version: 2
+updates:
+  # one pull request a week with every compatible crate update in it;
+  # security fixes come on their own as soon as they're known
+  - package-ecosystem: cargo
+    directory: /
+    schedule:
+      interval: weekly
+    groups:
+      crates:
+        update-types: [minor, patch]
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
