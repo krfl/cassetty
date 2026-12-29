@@ -272,9 +272,9 @@ impl Grid {
     }
 
     /// Redraws every symbol with ASCII, for fonts that lack the blocks and
-    /// braille and for terminals that draw them double wide. Pixels become
-    /// a space on the blend of their two colours, so pictures lose half
-    /// their rows but keep their shape. Letters in station text are left
+    /// braille and for terminals that draw them double wide. Each pair of
+    /// pixels becomes a space coloured with the blend of the two, so pictures
+    /// lose half their rows but keep their shape. Letters in station text are left
     /// alone; its dashes, dots and symbols are redrawn like the deck's own.
     pub fn flatten_to_ascii(&mut self) {
         let mut redrawn = Vec::new();
