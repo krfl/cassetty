@@ -150,7 +150,7 @@ impl Screen {
             unicode: std::env::var_os("CASSETTY_ASCII").is_none(),
         };
         let hints = match (&app.view, tier) {
-            (View::Find, deck::Tier::Pane | deck::Tier::Mini) => deck::hints::FIND_PANE,
+            (View::Find, _) if deck::face_tier(area) <= deck::Tier::Pane => deck::hints::FIND_PANE,
             (View::Find, _) if app.find.band == Band::Picks => deck::hints::FIND_PICKS,
             (View::Find, _) => deck::hints::FIND_SEARCH,
             (View::Sheet(_), _) => deck::hints::SHEET,

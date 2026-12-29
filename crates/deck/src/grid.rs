@@ -253,6 +253,24 @@ impl Grid {
         }
     }
 
+    /// Copies the top `rows` rows of `src` in with its corner at `(ox, oy)`.
+    pub fn paste(&mut self, src: &Grid, ox: i32, oy: i32, rows: i32) {
+        for y in 0..rows.min(src.h) {
+            for x in 0..src.w {
+                if self.ok(ox + x, oy + y) {
+                    *self.at_mut(ox + x, oy + y) = *src.at(x, y);
+                }
+            }
+        }
+        for (i, more) in &src.extra {
+            let (x, y) = (*i as i32 % src.w, *i as i32 / src.w);
+            if y < rows && self.ok(ox + x, oy + y) {
+                let at = self.idx(ox + x, oy + y);
+                self.extra.push((at, more.clone()));
+            }
+        }
+    }
+
     /// Darkens everything already drawn, for the keys overlay.
     pub fn dim_all(&mut self, k: f64) {
         let black = Col::C(Rgb(0, 0, 0));

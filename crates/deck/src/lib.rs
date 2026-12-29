@@ -139,12 +139,41 @@ pub fn tier_for(area: Rect) -> Tier {
     Tier::for_size(area.width, area.height)
 }
 
+/// Columns the small find or sheet takes beside the deck, gap included.
+const SIDE_W: u16 = 62;
+
+/// The deck that stays up with find or the sheet open beside it, when `area`
+/// has room for both.
+fn beside(area: Rect) -> Option<Tier> {
+    if area.width >= 120 + SIDE_W && area.height >= 35 {
+        Some(Tier::Large)
+    } else if area.width >= 100 + SIDE_W && area.height >= 30 {
+        Some(Tier::Full)
+    } else {
+        None
+    }
+}
+
+/// The layout find and the sheet use in `area`. They only come at 100 by 30,
+/// 60 by 18 and mini. From 162 by 30 the small one opens beside the deck,
+/// and below that they take the deck's place.
+pub fn face_tier(area: Rect) -> Tier {
+    if beside(area).is_some() {
+        return Tier::Pane;
+    }
+    match tier_for(area) {
+        Tier::Wide | Tier::Large | Tier::Full => Tier::Full,
+        Tier::Standard | Tier::Pane => Tier::Pane,
+        Tier::Mini => Tier::Mini,
+    }
+}
+
 /// Rows of results find shows at once in `area`, for paging.
 pub fn find_page_rows(area: Rect) -> usize {
-    match tier_for(area) {
-        Tier::Wide | Tier::Large | Tier::Full => screens::find::ROWS_L,
-        Tier::Standard | Tier::Pane => screens::find::ROWS_S,
+    match face_tier(area) {
         Tier::Mini => (area.height.min(3) as usize).saturating_sub(1).max(1),
+        Tier::Pane => screens::find::ROWS_S,
+        _ => screens::find::ROWS_L,
     }
 }
 
@@ -259,18 +288,27 @@ impl Deck {
         });
     }
 
-    /// Find and the sheet only come in the 100 by 30 and 60 by 18 layouts (and
-    /// mini), so larger tiers use the next one down.
-    ///
-    /// TODO: from 150 columns the page has find and the sheet open beside the
-    /// deck instead of swapping its face.
+    /// Find and the sheet with the deck: beside it when there's room,
+    /// otherwise in place of its face.
     fn draw_face(&self, frame: &Frame, area: Rect, buf: &mut Buffer, draw: impl FnOnce(&mut Grid, &Scene, Tier)) {
-        let face = match tier_for(area) {
-            Tier::Wide | Tier::Large | Tier::Full => Tier::Full,
-            Tier::Standard | Tier::Pane => Tier::Pane,
-            Tier::Mini => Tier::Mini,
+        let Some(deck) = beside(area) else {
+            return self.draw_as(frame, area, buf, face_tier(area), draw);
         };
-        self.draw_as(frame, area, buf, face, draw);
+        self.present(frame, area, buf, deck, |sc| {
+            let (dw, dh) = deck.size(area.width, area.height);
+            let mut g = Grid::new(dw + SIDE_W, dh);
+            match deck {
+                Tier::Large => screens::deck::deck_xl(&mut g, sc, 0, false),
+                _ => screens::deck::front_l(&mut g, sc),
+            }
+            // the small layout without its hint row, level with the middle of the deck
+            let mut side = Grid::new(60, 18);
+            draw(&mut side, sc, Tier::Pane);
+            let body_rows = dh as i32 - 4;
+            g.paste(&side, dw as i32 + 2, 1 + (body_rows - 17) / 2, 17);
+            scene::footer(&mut g, sc, dh as i32 - 2);
+            g
+        });
     }
 
     fn draw(&self, frame: &Frame, area: Rect, buf: &mut Buffer, draw: impl FnOnce(&mut Grid, &Scene, Tier)) {
@@ -285,6 +323,17 @@ impl Deck {
         tier: Tier,
         draw: impl FnOnce(&mut Grid, &Scene, Tier),
     ) {
+        self.present(frame, area, buf, tier, |sc| {
+            let (w, h) = tier.size(area.width, area.height);
+            let mut g = Grid::new(w, h);
+            draw(&mut g, sc, tier);
+            g
+        });
+    }
+
+    /// Clears `area`, builds the grid and copies it in, centred. `tier` is
+    /// the deck being drawn, which sets the reel speed.
+    fn present(&self, frame: &Frame, area: Rect, buf: &mut Buffer, tier: Tier, build: impl FnOnce(&Scene) -> Grid) {
         let area = area.intersection(buf.area);
         // the terminal's own colours around the deck
         for y in area.top()..area.bottom() {
@@ -298,12 +347,10 @@ impl Deck {
         if tier != Tier::Mini {
             self.tier.set(tier);
         }
-        let (w, h) = tier.size(area.width, area.height);
-        let mut g = Grid::new(w, h);
         let sc = Scene::new(frame, &self.motion, &self.window, &self.speakers);
-        draw(&mut g, &sc, tier);
-        let ox = area.x as i32 + (area.width as i32 - w as i32) / 2;
-        let oy = area.y as i32 + (area.height as i32 - h as i32) / 2;
+        let g = build(&sc);
+        let ox = area.x as i32 + (area.width as i32 - g.w) / 2;
+        let oy = area.y as i32 + (area.height as i32 - g.h) / 2;
         g.blit(buf, ox, oy, area, sc.quant, &mut self.colors.borrow_mut());
     }
 }

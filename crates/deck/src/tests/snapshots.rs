@@ -197,3 +197,32 @@ fn finishes_and_depths() {
         }
     }
 }
+
+/// From 162 by 30 find and the sheet open beside the deck. 184 by 35, where
+/// the large deck stays up, is in the tier snapshots above.
+#[test]
+fn beside_the_deck() {
+    use crate::{Tier, face_tier, find_page_rows};
+    let demo = Demo::new();
+    let frame = demo.frame(Mode::Playing, Look::default());
+    let deck = warmed(&frame, &frame);
+    let picks = demo.find_rows(true);
+    let view = demo.find_view(&picks, true, 3);
+    let sheet = demo.sheet();
+    insta::assert_snapshot!(
+        "find_beside_162x30",
+        shot(162, 30, |a, b| deck.render_find(&frame, &view, a, b))
+    );
+    insta::assert_snapshot!(
+        "sheet_beside_162x30",
+        shot(162, 30, |a, b| deck.render_sheet(&frame, &sheet, a, b))
+    );
+    let at = |w, h| Rect::new(0, 0, w, h);
+    // one column short and find takes the deck's place again
+    assert_eq!(face_tier(at(161, 30)), Tier::Full);
+    assert_eq!(find_page_rows(at(161, 30)), crate::screens::find::ROWS_L);
+    for (w, h) in [(162, 30), (181, 40), (182, 34), (182, 35), (184, 35), (300, 80)] {
+        assert_eq!(face_tier(at(w, h)), Tier::Pane, "{w}x{h}");
+        assert_eq!(find_page_rows(at(w, h)), crate::screens::find::ROWS_S, "{w}x{h}");
+    }
+}

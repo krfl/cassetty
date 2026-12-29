@@ -33,6 +33,12 @@ pub(crate) fn deck_l(g: &mut Grid, sc: &Scene) {
 
 /// 100 by 30, the main target.
 pub(crate) fn main_l(g: &mut Grid, sc: &Scene) {
+    front_l(g, sc);
+    footer(g, sc, 28);
+}
+
+/// The 100 column deck without its hint line.
+pub(crate) fn front_l(g: &mut Grid, sc: &Scene) {
     let p = sc.p;
     deck_l(g, sc);
     silk(g, p, 6, 2, "cassetty", true);
@@ -51,7 +57,6 @@ pub(crate) fn main_l(g: &mut Grid, sc: &Scene) {
     transport_tall(g, sc, 31, 21, 7, 1);
     volume(g, sc, 75, 21);
     knob(g, p, 84, 21, 9, 3, knob_value(sc));
-    footer(g, sc, 28);
 }
 
 /// 120 by 35: bigger meters and window, plus a display with a fourth line so
@@ -76,7 +81,7 @@ pub(crate) fn main_wide(g: &mut Grid, sc: &Scene) {
 
 /// The large deck with its left cheek at column `ox + 2`. With the dial,
 /// everything under the header moves down a row.
-fn deck_xl(g: &mut Grid, sc: &Scene, ox: i32, with_dial: bool) {
+pub(crate) fn deck_xl(g: &mut Grid, sc: &Scene, ox: i32, with_dial: bool) {
     let p = sc.p;
     let d = i32::from(with_dial);
     body(g, p, sc.quant, ox + 4, 1, 112, 31 + d, true, true, true);

@@ -1,0 +1,33 @@
+---
+source: crates/deck/src/tests/snapshots.rs
+expression: "shot(162, 30, |a, b| deck.render_find(&frame, &view, a, b))"
+---
+                                                                                                                                                                  
+  ▗▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▖                                                                
+      cassetty  STEREO STREAM DECK                           ● STEREO  ● ICY  ● LINK  ● BUFFER  ╎                                                                 
+   ╎                          ▗▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▖                          ╎                                                                 
+  ╎╎                          ▐ STARTER PICKS · 1/14                 ▌                                                                                            
+  ╎╎      10  ⢀⡀ 3   0 1      ▐                       ▀▀▀▀▀▀▀▀▀      ▌      10  5 ⢀⡀   0 1              ◐══◐  ▶ KEXP 90.3 FM  Khruangbin - Mari…  L ▌▌▌▌▌ R ▌▌▌▌▌ 
+   ╎  20   ⣄⢀⣄⡬⣿⠤⡦⢴⢴⣀⣰⣄⡀ 2    ▐      ▀▀▀▀▀▀▀▀       ▀▀▀▀▀ ▀▀▀▀▀▀     ▌  20   ⣄⢀⣄⡤⡧⢼⡧⢴⢴⣀⣰⣄⡀ 2    ╎                                                                 
+   ╎    ⣢⡤⠖⠛⠁  ⣿     ⠃⠉⠛⠿⣦⣄3  ▐    ▀▀ ▀▀▀▀▀▀ ▀▀  ▀▀▀ ▀▀▀▀▀▀▀▀▀▀▀▀    ▌    ⣢⡤⠖⠛⠁  ⠁⢸⡇   ⠃⠉⠛⠿⣦⣄3          PICKS   NAME   TAG   COUNTRY   tab        o   OUR ORDER   
+       ⠘⠁⠁     ⢸⡇         ⠟⠁  ▐    ▀  ▀▀ ▀▀▀  ▀▀▀ ▀▀ ▀▀▀▀▀▀▀▀▀       ▌   ⠘⠁⠁      ⢸⡇        ⠟⠁         ▀▀▀▀▀▀▀ ▀▀▀▀▀▀ ▀▀▀▀▀ ▀▀▀▀▀▀▀▀▀                             
+  ╎            ⠸⣇             ▐    ▀  ▀▀▀ ▀▀▀▀▀ ▀▀▀▀▀▀  ▀▀▀▀▀▀       ▌            ⢸⡇                    SEEK █ type to search about 50,000 stations               
+                ⣿             ▐    ▀▀ ▀▀▀▀▀▀▀▀▀▀▀▀▀  ▀▀▀▀▀▀▀▀▀ ▀▀    ▌            ⢸⣇                    ────────────────────────────────────────────────────────  
+                ⢿⡄  VU        ▐  ▀▀▀▀▀▀▀▀▀▀▀▀ ▀▀▀     ▀▀▀    ▀▀▀▀▀▀  ▌             ⣿  VU         ╎      ▶ KEXP 90.3 FM                  US  AAC 160           ●   
+       L       ▗▄▄▖  PEAK ●   ▐▀▀▀▀  ▀▀▀ ▀▀▀▀▀                   ▀▀▀▀▌   R       ▗▄▄▖  PEAK ●             WFMU 91.1 FM                  US  MP3 128           ●   
+   ╎                          ▝▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▘                                    Radio Paradise Main Mix       US  AAC 320           ●   
+                                      BUFFER           LISTENED                                         ▸ Radio Paradise Mellow Mix     US  AAC 320           ●   
+   ╎         ▀▀      ▀▀      ▀   ▀      ▀▀       ▀▀  ▀              FORMAT  AAC 160 kbps                  The quieter side of Radio Paradise                      
+         ▀▀  ▀  ▀▀▀  ▀      ▀▀           ▀       ▀   ▀              BUFFER  ▌▌▌▌▌▌▌▌▌▌ 6.2 s              FIP                           FR  AAC 192           ○   
+        ▀▀▀ ▀▀▀ ▀▀▀ ▀▀▀ ▀▀▀ ▀▀▀ ▀▀▀ ▀▀▀ ▀▀▀ ▀▀▀ ▀▀▀ ▀▀▀ ▀▀▀ ▀▀▀     ORIGIN  US · English                  FIP Jazz                      FR  AAC 192           ○   
+        Khruangbin - Maria También                                                                        NTS 1                         GB  MP3 256           ●   
+   ╎    indie · alternative · eclectic · public radio                               kexp.org     ╎        NTS 2                         GB  MP3 256           ●   
+                                                                                                        14 starter picks                              PgDn more   
+       █▀█ █ █ ▀▀█ ▄█  █▀▀     ▄▄▄▄▄▄▄ ▄▄▄▄▄▄▄ ▄▄▄▄▄▄▄ ▄▄▄▄▄▄▄ ▄▄▄▄▄▄▄     VOLUME     ⠄⣠⣤⣤⡂⠄          ▝▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▘
+       █ █:▀▀█ █▀▀: █  █▀█       ◀◀       ▶      ▌▌       ■      ▶▶        -18 dB    ⠐⢸⡏ ⠚⣿⠐     ╎                                                                
+       ▀▀▀   ▀ ▀▀▀ ▀▀▀ ▀▀▀     ▀▀▀▀▀▀▀ ▀▀▀▀▀▀▀ ▀▀▀▀▀▀▀ ▀▀▀▀▀▀▀ ▀▀▀▀▀▀▀     ● MUTE    ⠈⠨⠻⠿⠿⠫⠈                                                                      
+  ╎   LISTENING                   p      spc     spc      s       n                             ╎╎                                                                
+                                                                                                 ╎                                                                
+  ▝▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▘                                                                
+                                                                                                                                                                  
+                                                       space pause   n p station   / find   i info   ? keys

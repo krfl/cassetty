@@ -1,0 +1,33 @@
+---
+source: crates/deck/src/tests/snapshots.rs
+expression: "shot(162, 30, |a, b| deck.render_sheet(&frame, &sheet, a, b))"
+---
+                                                                                                                                                                  
+  ▗▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▖                                                                
+      cassetty  STEREO STREAM DECK                           ● STEREO  ● ICY  ● LINK  ● BUFFER  ╎                                                                 
+   ╎                          ▗▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▖                          ╎                                                                 
+  ╎╎                          ▐ STARTER PICKS · 1/14                 ▌                                                                                            
+  ╎╎      10  ⢀⡀ 3   0 1      ▐                       ▀▀▀▀▀▀▀▀▀      ▌      10  5 ⢀⡀   0 1              ◐══◐  ▶ KEXP 90.3 FM  Khruangbin - Mari…  L ▌▌▌▌▌ R ▌▌▌▌▌ 
+   ╎  20   ⣄⢀⣄⡬⣿⠤⡦⢴⢴⣀⣰⣄⡀ 2    ▐      ▀▀▀▀▀▀▀▀       ▀▀▀▀▀ ▀▀▀▀▀▀     ▌  20   ⣄⢀⣄⡤⡧⢼⡧⢴⢴⣀⣰⣄⡀ 2    ╎                                                                 
+   ╎    ⣢⡤⠖⠛⠁  ⣿     ⠃⠉⠛⠿⣦⣄3  ▐    ▀▀ ▀▀▀▀▀▀ ▀▀  ▀▀▀ ▀▀▀▀▀▀▀▀▀▀▀▀    ▌    ⣢⡤⠖⠛⠁  ⠁⢸⡇   ⠃⠉⠛⠿⣦⣄3          STATION INFORMATION                           esc closes  
+       ⠘⠁⠁     ⢸⡇         ⠟⠁  ▐    ▀  ▀▀ ▀▀▀  ▀▀▀ ▀▀ ▀▀▀▀▀▀▀▀▀       ▌   ⠘⠁⠁      ⢸⡇        ⠟⠁          KEXP 90.3 FM                              AAC · 160 kbps  
+  ╎            ⠸⣇             ▐    ▀  ▀▀▀ ▀▀▀▀▀ ▀▀▀▀▀▀  ▀▀▀▀▀▀       ▌            ⢸⡇                    Seattle, Washington · US · English                        
+                ⣿             ▐    ▀▀ ▀▀▀▀▀▀▀▀▀▀▀▀▀  ▀▀▀▀▀▀▀▀▀ ▀▀    ▌            ⢸⣇                    NOW PLAYING Khruangbin - Maria También · changed 1:12 a…  
+                ⢿⡄  VU        ▐  ▀▀▀▀▀▀▀▀▀▀▀▀ ▀▀▀     ▀▀▀    ▀▀▀▀▀▀  ▌             ⣿  VU         ╎      ICY         real titles, lamp green · name "KEXP 90.3 F…  
+       L       ▗▄▄▖  PEAK ●   ▐▀▀▀▀  ▀▀▀ ▀▀▀▀▀                   ▀▀▀▀▌   R       ▗▄▄▖  PEAK ●           TAGS        indie, alternative, eclectic, public radio    
+   ╎                          ▝▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▘                                  FORMAT      AAC · 160 kbps · 44.1 kHz · stereo, as deco…  
+                                      BUFFER           LISTENED                                         BUFFER      6.2 s held, aiming for 8.0 s · no dropouts    
+   ╎         ▀▀      ▀▀      ▀   ▀      ▀▀       ▀▀  ▀              FORMAT  AAC 160 kbps                LISTENING   0:42:17 on this station                       
+         ▀▀  ▀  ▀▀▀  ▀      ▀▀           ▀       ▀   ▀              BUFFER  ▌▌▌▌▌▌▌▌▌▌ 6.2 s            HOMEPAGE    https://www.kexp.org                 h  open  
+        ▀▀▀ ▀▀▀ ▀▀▀ ▀▀▀ ▀▀▀ ▀▀▀ ▀▀▀ ▀▀▀ ▀▀▀ ▀▀▀ ▀▀▀ ▀▀▀ ▀▀▀ ▀▀▀     ORIGIN  US · English                STREAM      https://kexp.streamguys1.com/kexp16… y  copy  
+        Khruangbin - Maria También                                                                      DIRECTORY   7,342 votes · 1,204 plays in the last day     
+   ╎    indie · alternative · eclectic · public radio                               kexp.org     ╎      LAST CHECK  OK, 2 days ago                                
+                                                                                                        ▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀ 
+       █▀█ █ █ ▀▀█ ▄█  █▀▀     ▄▄▄▄▄▄▄ ▄▄▄▄▄▄▄ ▄▄▄▄▄▄▄ ▄▄▄▄▄▄▄ ▄▄▄▄▄▄▄     VOLUME     ⠄⣠⣤⣤⡂⠄          ▝▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▘
+       █ █:▀▀█ █▀▀: █  █▀█       ◀◀       ▶      ▌▌       ■      ▶▶        -18 dB    ⠐⢸⡏ ⠚⣿⠐     ╎                                                                
+       ▀▀▀   ▀ ▀▀▀ ▀▀▀ ▀▀▀     ▀▀▀▀▀▀▀ ▀▀▀▀▀▀▀ ▀▀▀▀▀▀▀ ▀▀▀▀▀▀▀ ▀▀▀▀▀▀▀     ● MUTE    ⠈⠨⠻⠿⠿⠫⠈                                                                      
+  ╎   LISTENING                   p      spc     spc      s       n                             ╎╎                                                                
+                                                                                                 ╎                                                                
+  ▝▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▘                                                                
+                                                                                                                                                                  
+                                                       space pause   n p station   / find   i info   ? keys

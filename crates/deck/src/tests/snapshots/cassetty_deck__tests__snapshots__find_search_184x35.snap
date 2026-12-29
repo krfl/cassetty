@@ -3,33 +3,36 @@ source: crates/deck/src/tests/snapshots.rs
 expression: "shot(w, h, |a, b| deck.render_find(&frame, &view, a, b))"
 ---
                                                                                                                                                                                         
+   ▗▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▖                                                                 
+       cassetty  STEREO STREAM DECK                                               ● STEREO  ● ICY  ● LINK  ● BUFFER                                                                     
+    ╎                                                                                                                 ╎                                                                 
+   ╎╎                              ▗▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▖                               ╎                                                                 
+   ╎╎                              ▐ STARTER PICKS · 1/14                             ▌                              ╎                                                                  
+    ╎                              ▐                               ▀▀▀ ▀▀▀▀▀▀▀        ▌                               ╎                                                                 
+    ╎      10 7  ⢀⡀ 3  1 0  1      ▐         ▀▀▀▀▀▀▀▀            ▀▀ ▀▀▀▀▀▀▀▀▀▀        ▌      10 7  5 ⢀⡀  1 0  1                                                                         
+        20   ⡀ ⣠⣀⣼⡧⠤⡦⢴⠤⣤⣀⣴⣀⡀  2    ▐       ▀▀    ▀▀▀ ▀▀       ▀▀▀ ▀▀▀ ▀▀▀▀   ▀▀▀      ▌   20   ⡀ ⣠⣀⣼⠤⢼⡧⢴⠤⣤⣀⣴⣀⡀  2            ◐══◐  ▶ KEXP 90.3 FM  Khruangbin - Mari…  L ▌▌▌▌▌ R ▌▌▌▌▌  
+   ╎     ⢠⣀⡤⠖⠻⠉⠈ ⠸⣇      ⠋⠙⠛⠷⣦⣄ 3  ▐      ▀  ▀▀▀▀▀▀▀▀  ▀    ▀▀  ▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀     ▌    ⢠⣀⡤⠖⠻⠉⠈ ⠈ ⢸⡇    ⠋⠙⠛⠷⣦⣄ 3                                                                     
+        ⠠⠚⠓       ⣿           ⠙⡿⠃  ▐     ▀   ▀▀▀▀▀▀ ▀   ▀▀▀▀  ▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀         ▌   ⠠⠚⠓        ⢸⡇         ⠙⡿⠃          PICKS   NAME   TAG   COUNTRY   tab        o   MOST PLAYED  
+                  ⢿⡄               ▐     ▀   ▀ ▀▀▀▀▀▀  ▀▀▀ ▀▀▀▀▀▀▀   ▀▀▀▀▀▀▀▀         ▌              ⢸⡇                     ▀▀▀▀▀▀▀ ▀▀▀▀▀▀ ▀▀▀▀▀ ▀▀▀▀▀▀▀▀▀                              
+                  ⢸⡇               ▐      ▀  ▀▀▀▀▀▀▀▀▀▀▀ ▀▀▀▀▀▀▀ ▀▀▀▀▀▀▀▀▀▀▀▀  ▀▀     ▌              ⢸⡇               ╎      SEEK jazz█                                                 
+    ╎             ⠘⣷               ▐      ▀ ▀ ▀▀▀ ▀▀▀▀▀▀▀ ▀▀▀▀    ▀▀▀         ▀▀      ▌              ⢸⡇                      ────────────────────────────────────────────────────────   
+                   ⣿   VU          ▐  ▀▀▀▀▀  ▀▀▀▀▀▀▀▀▀▀▀▀▀▀         ▀▀▀▀▀▀▀▀▀▀ ▀▀▀▀▀  ▌              ⠘⣧  VU           ╎        TSF JAZZ                      FR  MP3 128           ●    
+    ╎   L         ▗▄▄▖    PEAK ●   ▐▀ ▀▀     ▀▀▀  ▀▀▀▀▀▀▀                         ▀▀ ▀▌   R         ▗▄▄▖    PEAK ●             Radio Swiss Jazz              CH  MP3 128           ●    
+                                   ▝▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▘                               ╎      ▸ Jazz24                        US  AAC 64            ●    
+                                              BUFFER                 LISTENED                                         ╎        jazz, public radio                                       
+                                                                                                                               WBGO Jazz 88.3                US  MP3 128           ●    
+    ╎         ▀▀      ▀▀      ▀   ▀      ▀▀       ▀▀  ▀                                                              ╎         FIP Jazz                      FR  AAC 192           ●    
+          ▀▀  ▀  ▀▀▀  ▀      ▀▀           ▀       ▀   ▀                                                                        The Jazz Groove               US  MP3 128           ●    
+         ▀▀▀ ▀▀▀ ▀▀▀ ▀▀▀ ▀▀▀ ▀▀▀ ▀▀▀ ▀▀▀ ▀▀▀ ▀▀▀ ▀▀▀ ▀▀▀ ▀▀▀ ▀▀▀ ▀▀▀ ▀▀▀ ▀▀▀ ▀▀▀ ▀▀▀ ▀▀▀ ▀▀▀ ▀▀▀ ▀▀▀ ▀▀▀ ▀▀▀ ▀▀▀      ╎        JAZZ.FM91                     CA  MP3 64            ●    
+         FORMAT  AAC 160 kbps              BUFFER  ▌▌▌▌▌▌▌▌▌▌ 6.2 s    ORIGIN  US · English                                    Jazz FM                       GB  AAC 48            ●    
+         Khruangbin - Maria También                                                                                          1-8 of 412                                    PgDn more    
+   ╎     indie · alternative · eclectic · public radio                                                   kexp.org          ▝▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▘ 
+                                                                                                                     ╎                                                                  
+        █▀█ █ █ ▀▀█ ▄█  █▀▀         ▄▄▄▄▄▄▄▄  ▄▄▄▄▄▄▄▄  ▄▄▄▄▄▄▄▄  ▄▄▄▄▄▄▄▄  ▄▄▄▄▄▄▄▄        VOLUME       ⠄⣠⣤⣤⡂⠄                                                                         
+        █ █:▀▀█ █▀▀: █  █▀█            ◀◀        ▶         ▌▌        ■         ▶▶           -18 dB      ⠐⢸⡏ ⠚⣿⠐       ╎                                                                 
+        ▀▀▀   ▀ ▀▀▀ ▀▀▀ ▀▀▀         ▀▀▀▀▀▀▀▀  ▀▀▀▀▀▀▀▀  ▀▀▀▀▀▀▀▀  ▀▀▀▀▀▀▀▀  ▀▀▀▀▀▀▀▀        ● MUTE      ⠈⠨⠻⠿⠿⠫⠈                                                                         
+    ╎  LISTENING                       p        spc       spc        s         n                                                                                                        
                                                                                                                                                                                         
-                                                                                                                                                                                        
-                                            ▗▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▖                                            
-                                                 ◐══◐  ▶ KEXP 90.3 FM  Khruangbin - Maria También                  L ▌▌▌▌▌▌▌▌ R ▌▌▌▌▌▌▌▌  ╎                                             
-                                             ╎                                                                                            ╎                                             
-                                            ╎╎   PICKS   NAME   TAG   COUNTRY   tab                             o SORT  MOST PLAYED                                                     
-                                            ╎╎  ▀▀▀▀▀▀▀ ▀▀▀▀▀▀ ▀▀▀▀▀ ▀▀▀▀▀▀▀▀▀                                                                                                          
-                                             ╎   SEEK jazz█                                         name contains "jazz" · 412 stations   ╎                                             
-                                             ╎   ──────────────────────────────────────────────────────────────────────────────────────                                                 
-                                                   STATION                     TAGS                    CC  FORMAT   PLAYS, LAST DAY OK                                                  
-                                            ╎      TSF JAZZ                    jazz, french            FR  MP3 128  ━━━━━━━━  2,140  ●                                                  
-                                                   Radio Swiss Jazz            jazz, smooth jazz, sw…  CH  MP3 128  ━━━━━━━━  1,890  ●                                                  
-                                                 ▸ Jazz24                      jazz, public radio      US  AAC 64   ━━━━━━━─  1,502  ●     ╎                                            
-                                                   WBGO Jazz 88.3              jazz, public radio, n…  US  MP3 128  ━━━━━━──  1,377  ●                                                  
-                                             ╎     FIP Jazz                    jazz, french            FR  AAC 192  ━━━━━━──  1,210  ●                                                  
-                                                   The Jazz Groove             jazz, smooth jazz       US  MP3 128  ━━━━━───    980  ●                                                  
-                                             ╎     JAZZ.FM91                   jazz, blues, toronto    CA  MP3 64   ━━━━━───    744  ●                                                  
-                                                   Jazz FM                     jazz, soul              GB  AAC 48   ━━━━━───    690  ●                                                  
-                                                   KJAZZ 88.1                  jazz, blues             US  AAC 64   ━━━━────    512  ●                                                  
-                                                   ABC Jazz                    jazz                    AU  AAC 96   ━━━━────    431  ●                                                  
-                                             ╎     Linn Jazz                   jazz, audiophile        GB  MP3 320  ━━━─────    377  ●     ╎                                            
-                                                   Jazz Radio Blues            blues, jazz             FR  MP3 128  ━━━─────    262  ●                                                  
-                                                   101 Smooth Jazz             smooth jazz             US  MP3 64   ━━──────    140  ×                                                  
-                                                   ČRo Jazz                    jazz, czech, public     CZ  MP3 128  ━━──────     96  ●     ╎                                            
-                                                 ──────────────────────────────────────────────────────────────────────────────────────                                                 
-                                            ╎    1-14 of 412    × failed its last check. Still listed, still playable         PgDn more   ╎╎                                            
-                                                                                                                                           ╎                                            
-                                            ▝▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▘                                            
+   ▝▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▘                                                                 
                                                                                                                                                                                         
                                                                   space pause   n p station   / find   i info   ? keys
