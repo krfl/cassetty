@@ -1,36 +1,22 @@
 # cassetty
 
-An internet radio player for the terminal that looks like a portable cassette deck: a smoked cassette window between two backlit needle meters, an amber dot-matrix display and a rolling counter, in black or silver with walnut cheeks.
+Internet radio for your terminal, in the shape of a cassette deck.
 
-![cassetty playing a station in a wide terminal, with the tuner dial and a speaker on each side](assets/screenshot.png)
+![cassetty playing a station in a wide terminal, with a tuner dial and a speaker on each side](assets/screenshot.png)
 
-It streams. Nothing is saved, recorded or downloaded. You find a station, listen and leave it running in a corner of the screen.
-
-## What it does
-
-- Plays MP3, AAC (including HE-AAC and HE-AACv2), Ogg Vorbis, Opus and FLAC streams, plain HTTP or HLS, with no ffmpeg or other player to install.
-- Shows now playing from the stream's ICY metadata, and tells you plainly when a station sends no titles or sends junk instead of a track.
-- Searches the [Radio Browser](https://www.radio-browser.info) directory of about 50,000 stations by name, tag or country, and ships with fourteen starter picks.
-- Draws real VU meters from the audio it plays, with proper needle ballistics. Their lamps go out when the deck is paused or stopped, or the stream has failed or lost its link.
-- Reconnects quietly when a stream drops. With a few seconds in the buffer you usually won't hear it.
-- Remembers the last station and the volume, and resumes on the next launch.
-- Makes use of a big terminal. From 184 by 35 the deck gets a tuner dial with the stations either side of this one, and a speaker on each side with cones that move with the music. In a terminal of 162 by 30 or larger, find and the station sheet open beside the deck instead of taking its place.
-
-The left reel shows the buffer, so you can watch a dropout coming. The right reel fills with your time on the station, which is also what the counter shows.
+Pick a station and leave it running in a corner of the screen. The reels turn and the needles follow the music while the display shows what's on. cassetty only streams. It doesn't save or record anything.
 
 ## Install
 
 cassetty runs on macOS and Linux. Windows isn't supported.
 
-You need a Rust toolchain (1.88 or newer). On Linux you also need the ALSA development headers, which is `libasound2-dev` on Debian and Ubuntu and `alsa-lib-devel` on Fedora. PipeWire and PulseAudio both work through ALSA.
-
-Install it straight from GitHub:
+You need [Rust](https://rustup.rs) 1.88 or newer. On Linux you also need the ALSA headers: `libasound2-dev` on Debian and Ubuntu, `alsa-lib-devel` on Fedora.
 
 ```sh
 cargo install --git https://github.com/krfl/cassetty
 ```
 
-Or clone the repository and build it locally:
+Or build it from a clone:
 
 ```sh
 git clone https://github.com/krfl/cassetty
@@ -38,63 +24,66 @@ cd cassetty
 cargo install --path .
 ```
 
-Either way the `cassetty` binary ends up in `~/.cargo/bin`.
-
-## Use
+## Listen
 
 ```sh
 cassetty
 ```
 
-The first launch opens the starter picks. After that cassetty resumes the last station. To try a stream url without the deck:
+The first time, you get a list of fourteen stations to start with. Pick one with the arrow keys and press `enter`. After that, cassetty starts on the station you last played.
+
+Press `/` to find more. You can search about 50,000 stations from [Radio Browser](https://www.radio-browser.info) by name, tag or country. `tab` changes what you search by.
+
+| Key | What it does |
+|---|---|
+| `space` | Play or pause |
+| `s` | Stop |
+| `n` `p` | Next or previous station |
+| `+` `-` | Volume |
+| `m` | Mute |
+| `/` | Find stations |
+| `i` | About this station |
+| `F` | Black or silver deck |
+| `?` | Show all the keys |
+| `q` | Quit |
+
+## Good to know
+
+The left reel is the buffer and the right reel is how long you've listened. If the left one runs low, the connection is struggling.
+
+When a stream drops, cassetty reconnects on its own. Press `r` if you don't want to wait.
+
+Some stations don't send track titles. The deck tells you when that's the case, so you know it isn't broken.
+
+The deck grows with your terminal. In a small pane it's a few lines, and at 184 columns by 35 rows you get a tuner dial and a pair of speakers.
+
+To try a stream that isn't in the directory:
 
 ```sh
 cassetty play https://kexp.streamguys1.com/kexp160.aac
 ```
 
-### Keys
+## Settings
 
-| Key | Does |
-|---|---|
-| `space` | Play or pause. Pause holds the connection for 30 seconds |
-| `s` | Stop |
-| `n` `p` | Next or previous station in the list on the label |
-| `+` `-` | Volume in 2 dB steps |
-| `m` | Mute. The needles keep moving, they measure the stream |
-| `/` | Find stations |
-| `i` | Station information |
-| `F` | Black or silver finish |
-| `r` | Retry now when the link is lost |
-| `?` | All the keys |
-| `q` | Quit |
-
-In find, `tab` changes between the starter picks and searching by name, tag or country, `o` changes the sort and `enter` plays the selected station. On the station sheet, `h` opens the homepage and `y` copies the stream url.
-
-## Config
-
-`~/.config/cassetty/config.toml` (or under `$XDG_CONFIG_HOME`):
+Settings are optional. They go in `~/.config/cassetty/config.toml`:
 
 ```toml
 finish = "auto"    # "auto", "black" or "silver"
-ascii = false      # true draws the deck with ASCII characters only
+ascii = false      # true draws the deck with plain ASCII characters
 ```
 
-With `auto` the finish follows your terminal: silver on a light background and black on a dark one. Truecolor is used when `COLORTERM` says `truecolor` or `24bit`, and 256 colours otherwise.
+With `auto`, the deck is silver on a light terminal and black on a dark one.
 
-The deck is drawn with block, braille and box characters. If your font lacks them, or your terminal draws them double wide as some do in East Asian locales, set `ascii = true` or start cassetty with `CASSETTY_ASCII=1`. You get a coarser picture, dotted needles and plain digits, but everything lines up.
+If the deck looks garbled or its parts don't line up, your font or terminal is having trouble with the characters it's drawn with. Set `ascii = true` for a simpler deck that any terminal can draw.
 
-The last station and volume are kept in `~/.local/state/cassetty/state.json`.
+## Stations
 
-## Notes
+The station list comes from Radio Browser, a free directory run by volunteers. cassetty sends your searches there and lets it know when you tune in to a station, which is how its popularity counts work. Beyond that it only talks to the station you're playing.
 
-Station data comes from Radio Browser, which is public domain. cassetty sends a User-Agent, caches searches for the session and reports a click when you tune in, as the API asks. Streams, names and homepages belong to the stations.
+SomaFM asks third-party apps not to carry its streams, so you won't find them in search.
 
-SomaFM's terms don't allow third-party apps, so their streams are left out of search results.
-
-The starter picks are public streams, either listed by the stations themselves or found in Radio Browser. If you run one of them and would rather it wasn't a default, open an issue and I'll take it out.
-
-AAC decoding uses [rusty_aac](https://crates.io/crates/rusty_aac), a pure Rust decoder. Its authors say they wrote it independently from the ISO specification. Like any AAC implementation it comes with a copyright licence but no patent licence.
+If you run one of the starter stations and would rather it wasn't on the list, open an issue and I'll take it out.
 
 ## Licence
 
-MIT or Apache-2.0, at your option.
+MIT or Apache-2.0, whichever you prefer.
