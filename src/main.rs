@@ -63,8 +63,8 @@ fn run_deck() -> Result<()> {
     ui::run(app, |f, app, dt| screen.draw(f, app, dt))
 }
 
-/// An environment switch is on when it's set to anything but nothing, 0,
-/// false, no or off.
+/// An environment switch is on when it's set, unless it's empty, 0, false,
+/// no or off.
 fn env_on(value: Option<&str>) -> bool {
     value.is_some_and(|v| {
         !matches!(
