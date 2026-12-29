@@ -1,0 +1,30 @@
+                                                                                                    
+  ▗▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▖  
+      cassetty  STEREO STREAM DECK                           ● STEREO  ● ICY  ● LINK  ● BUFFER  ╎   
+   ╎             ╭─ KEYS ─────────────────────────────────────── ? or esc closes ─╮             ╎   
+  ╎╎             │                                                                │                 
+  ╎╎      10  5  │  PLAYING                        FINDING                        │3⣀  0 1          
+   ╎  20   ⣄⢀⣄⡤⡧⠤│   space  play or pause           /      find stations          │⡦⣿⢴⣀⣰⣄⡀ 2    ╎   
+   ╎    ⣢⡤⠖⠛⠁  ⠁ │   s      stop                    tab    change band            │ ⣿  ⠃⠉⠛⠿⣦⣄3      
+       ⠘⠁⠁       │   n      next station            ↑ ↓    move                   │⢀⣿       ⠟⠁      
+  ╎              │   p      previous station        enter  play                   │⢸⡇               
+                 │   + -    volume                  o      sort                   │⢸⡇               
+                 │   m      mute                    i      station sheet          │⢸⡇ VU         ╎  
+       L       ▗▄│   r      retry a lost link       esc    back to the deck       │▄▖  PEAK ●       
+   ╎             │                                                                │                 
+                 │  DISPLAY                        MOUSE                          │                 
+   ╎         ▀▀  │   v      display mode           click any key on the deck      │ kbps            
+         ▀▀  ▀  ▀│   F      black or silver        scroll the knob for volume     │▌▌▌ 6.2 s        
+        ▀▀▀ ▀▀▀ ▀│   ?      this list              click the window to pause      │glish            
+        Khruangbi│   q      quit                   double click a row to play     │                 
+   ╎    indie · a│                                                                │ kexp.org     ╎  
+                 │                                                                │                 
+       █▀█ █ █ ▀▀│   ◀◀ ▶▶  step through STARTER PICKS, now 1 of 14               │   ⠄⣠⣤⣤⡂⠄        
+       █ █:▀▀█ █▀│                                                                │  ⠐⢸⡏ ⠚⣿⠐     ╎  
+       ▀▀▀   ▀ ▀▀│  Hints under the deck shrink to "? keys" after a few launches. │  ⠈⠨⠻⠿⠿⠫⠈        
+  ╎   LISTENING  │                                                                │             ╎╎  
+                 ╰────────────────────────────────────────────────────────────────╯              ╎  
+  ▝▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▘  
+                                                                                                    
+                  space pause   n p station   / find   i info   v display   ? keys                  
+                                                                                                    

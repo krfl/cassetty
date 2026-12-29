@@ -1,0 +1,27 @@
+---
+source: crates/deck/src/tests/snapshots.rs
+expression: "shot(w, h, |a, b| deck.render_keys(&frame, a, b))"
+---
+ ▗▄▄▄▄▄╭─ KEYS ─────────────────────────────────────── ? or esc closes ─╮▄▄▄▄▄▖ 
+   cass│                                                                │ BUF   
+       │  PLAYING                        FINDING                        │       
+       │   space  play or pause           /      find stations          │       
+     10│   s      stop                    tab    change band            │       
+   20  │   n      next station            ↑ ↓    move                   │⣀⡀ 3   
+    ⢠⠷⡚│   p      previous station        enter  play                   │⠙⠻⢶⠆   
+       │   + -    volume                  o      sort                   │  ⠁    
+       │   m      mute                    i      station sheet          │       
+    L  │   r      retry a lost link       esc    back to the deck       │  ●    
+       │                                                                │       
+       │  DISPLAY                        STATION SHEET                  │       
+      ▀│   F      black or silver         h      open the homepage      │ s     
+     ▀▀│   ?      this list               y      copy the stream url    │       
+     Kh│   q      quit                    enter  play this station      │       
+     in│                                                                │rg     
+       │                                                                │       
+    █▀█│                                                                │⠄      
+    █ █│   ◀◀ ▶▶  step through STARTER PICKS, now 1 of 14               │⠐      
+    ▀▀▀│                                                                │⠈      
+ ▝▀▀▀▀▀│  Settings live in ~/.config/cassetty/config.toml               │▀▀▀▀▀▘ 
+       │                                                                │       
+       ╰────────────────────────────────────────────────────────────────╯

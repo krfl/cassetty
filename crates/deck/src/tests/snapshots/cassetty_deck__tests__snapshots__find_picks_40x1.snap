@@ -1,0 +1,5 @@
+---
+source: crates/deck/src/tests/snapshots.rs
+expression: "shot(w, h, |a, b| deck.render_find(&frame, &view, a, b))"
+---
+SEEK █

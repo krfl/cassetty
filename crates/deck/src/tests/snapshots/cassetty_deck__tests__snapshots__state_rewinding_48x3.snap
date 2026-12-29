@@ -1,0 +1,7 @@
+---
+source: crates/deck/src/tests/snapshots.rs
+expression: "shot(w, h, |a, b| deck.render(&frame, a, b))"
+---
+ ◓══◓  « WFMU 91.1 FM                    0:32:53
+         Khruangbin - Maria También             
+         L──────━───────────«────────────━─────R

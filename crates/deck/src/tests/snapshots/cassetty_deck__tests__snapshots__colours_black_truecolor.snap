@@ -1,0 +1,23 @@
+---
+source: crates/deck/src/tests/snapshots.rs
+expression: s
+---
+outside    ( 0, 0) " " fg=Reset bg=Reset NONE
+fascia     (50,25) " " fg=Reset bg=Rgb(28, 29, 32) NONE
+silk       ( 6, 2) "c" fg=Rgb(199, 202, 208) bg=Rgb(25, 25, 28) BOLD
+walnut     ( 2,12) " " fg=Reset bg=Rgb(90, 53, 32) NONE
+bezel      (30, 3) "▗" fg=Rgb(12, 12, 13) bg=Rgb(28, 29, 32) NONE
+label      (32, 4) "S" fg=Rgb(58, 47, 31) bg=Rgb(220, 207, 178) BOLD
+window     (40, 8) " " fg=Reset bg=Rgb(67, 64, 60) NONE
+meter      (16, 7) " " fg=Reset bg=Rgb(242, 215, 161) NONE
+glass      ( 6,15) " " fg=Reset bg=Rgb(18, 13, 7) NONE
+readout    (76,15) "A" fg=Rgb(255, 181, 71) bg=Rgb(18, 13, 7) NONE
+key        (31,21) "▄" fg=Rgb(52, 54, 59) bg=Rgb(28, 29, 32) NONE
+key lit    (37,21) "▄" fg=Rgb(52, 54, 59) bg=Rgb(28, 29, 32) NONE
+counter    ( 7,22) "█" fg=Rgb(241, 236, 226) bg=Rgb(17, 17, 19) NONE
+hint       (24,28) "s" fg=Reset bg=Reset BOLD
+hint dim   (31,28) "a" fg=Reset bg=Reset DIM
+plate      (10, 7) "e" fg=Rgb(107, 103, 94) bg=Rgb(214, 211, 201) NONE
+plate ink  ( 9, 4) "S" fg=Rgb(214, 211, 201) bg=Rgb(31, 29, 25) BOLD
+plate band (30, 4) " " fg=Reset bg=Rgb(31, 29, 25) NONE
+shadow     (12,24) "▀" fg=Rgb(9, 9, 10) bg=Rgb(25, 25, 28) NONE

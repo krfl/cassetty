@@ -1,0 +1,23 @@
+---
+source: crates/deck/src/tests/snapshots.rs
+expression: s
+---
+outside    ( 0, 0) " " fg=Reset bg=Reset NONE
+fascia     (50,25) " " fg=Reset bg=Indexed(251) NONE
+silk       ( 6, 2) "c" fg=Indexed(234) bg=Indexed(251) BOLD
+walnut     ( 2,12) " " fg=Reset bg=Indexed(94) NONE
+bezel      (30, 3) "▗" fg=Indexed(234) bg=Indexed(251) NONE
+label      (32, 4) "S" fg=Indexed(236) bg=Indexed(187) BOLD
+window     (40, 8) " " fg=Reset bg=Indexed(233) NONE
+meter      (16, 7) " " fg=Reset bg=Indexed(223) NONE
+glass      ( 6,15) " " fg=Reset bg=Indexed(232) NONE
+readout    (76,15) "A" fg=Indexed(214) bg=Indexed(232) NONE
+key        (31,21) "▄" fg=Indexed(253) bg=Indexed(251) NONE
+key lit    (37,21) "▄" fg=Indexed(253) bg=Indexed(251) NONE
+counter    ( 7,22) "█" fg=Indexed(255) bg=Indexed(233) NONE
+hint       (24,28) "s" fg=Reset bg=Reset BOLD
+hint dim   (31,28) "a" fg=Reset bg=Reset DIM
+plate      (10, 7) "e" fg=Indexed(242) bg=Indexed(252) NONE
+plate ink  ( 9, 4) "S" fg=Indexed(252) bg=Indexed(234) BOLD
+plate band (30, 4) " " fg=Reset bg=Indexed(234) NONE
+shadow     (12,24) "▀" fg=Indexed(243) bg=Indexed(251) NONE

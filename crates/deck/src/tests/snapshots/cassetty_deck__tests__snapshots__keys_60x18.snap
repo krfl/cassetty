@@ -1,0 +1,22 @@
+---
+source: crates/deck/src/tests/snapshots.rs
+expression: "shot(w, h, |a, b| deck.render_keys(&frame, a, b))"
+---
+ ╭─ KEYS ──────────────────────────────────── esc closes ─╮ 
+ │ PLAYING                     FINDING                    │ 
+ │  space  play or pause        /      find stations      │ 
+ │  s      stop                 tab    change band        │ 
+ │  n      next station         ↑ ↓    move               │ 
+ │  p      previous station     enter  play               │ 
+ │  + -    volume               o      sort               │ 
+ │  m      mute                 i      station sheet      │ 
+ │  r      retry a lost link    esc    back to the deck   │ 
+ │                                                        │ 
+ │ DISPLAY                                                │ 
+ │  F      black or silver      q      quit               │ 
+ │  ?      this list                                      │ 
+ │                                                        │ 
+ │  ◀◀ ▶▶  step through STARTER PICKS, now 1 of 14        │ 
+ │                                                        │ 
+▝╰────────────────────────────────────────────────────────╯▘
+    space pause   n p station   / find   i info   ? keys

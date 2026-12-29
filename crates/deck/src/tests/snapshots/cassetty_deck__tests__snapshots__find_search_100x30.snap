@@ -1,0 +1,33 @@
+---
+source: crates/deck/src/tests/snapshots.rs
+expression: "shot(w, h, |a, b| deck.render_find(&frame, &view, a, b))"
+---
+                                                                                                    
+  ▗▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▖  
+       ◐══◐  ▶ KEXP 90.3 FM  Khruangbin - Maria También                  L ▌▌▌▌▌▌▌▌ R ▌▌▌▌▌▌▌▌  ╎   
+   ╎                                                                                            ╎   
+  ╎╎   PICKS   NAME   TAG   COUNTRY   tab                             o SORT  MOST PLAYED           
+  ╎╎  ▀▀▀▀▀▀▀ ▀▀▀▀▀▀ ▀▀▀▀▀ ▀▀▀▀▀▀▀▀▀                                                                
+   ╎   SEEK jazz█                                         name contains "jazz" · 412 stations   ╎   
+   ╎   ──────────────────────────────────────────────────────────────────────────────────────       
+         STATION                     TAGS                    CC  FORMAT   PLAYS, LAST DAY OK        
+  ╎      TSF JAZZ                    jazz, french            FR  MP3 128  ━━━━━━━━  2,140  ●        
+         Radio Swiss Jazz            jazz, smooth jazz, sw…  CH  MP3 128  ━━━━━━━━  1,890  ●        
+       ▸ Jazz24                      jazz, public radio      US  AAC 64   ━━━━━━━─  1,502  ●     ╎  
+         WBGO Jazz 88.3              jazz, public radio, n…  US  MP3 128  ━━━━━━──  1,377  ●        
+   ╎     FIP Jazz                    jazz, french            FR  AAC 192  ━━━━━━──  1,210  ●        
+         The Jazz Groove             jazz, smooth jazz       US  MP3 128  ━━━━━───    980  ●        
+   ╎     JAZZ.FM91                   jazz, blues, toronto    CA  MP3 64   ━━━━━───    744  ●        
+         Jazz FM                     jazz, soul              GB  AAC 48   ━━━━━───    690  ●        
+         KJAZZ 88.1                  jazz, blues             US  AAC 64   ━━━━────    512  ●        
+         ABC Jazz                    jazz                    AU  AAC 96   ━━━━────    431  ●        
+   ╎     Linn Jazz                   jazz, audiophile        GB  MP3 320  ━━━─────    377  ●     ╎  
+         Jazz Radio Blues            blues, jazz             FR  MP3 128  ━━━─────    262  ●        
+         101 Smooth Jazz             smooth jazz             US  MP3 64   ━━──────    140  ×        
+         ČRo Jazz                    jazz, czech, public     CZ  MP3 128  ━━──────     96  ●     ╎  
+       ──────────────────────────────────────────────────────────────────────────────────────       
+  ╎    1-14 of 412    × failed its last check. Still listed, still playable         PgDn more   ╎╎  
+                                                                                                 ╎  
+  ▝▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▘  
+                                                                                                    
+                        space pause   n p station   / find   i info   ? keys

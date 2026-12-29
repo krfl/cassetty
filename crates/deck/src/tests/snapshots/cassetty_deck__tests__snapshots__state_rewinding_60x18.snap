@@ -1,0 +1,22 @@
+---
+source: crates/deck/src/tests/snapshots.rs
+expression: "shot(w, h, |a, b| deck.render(&frame, a, b))"
+---
+ cassetty                           ● ST ● ICY ● LINK ● BUF 
+         ▐ STARTER PICKS · 2/14                    ▌        
+         ▐                         ▀▀▀ ▀▀▀▀▀▀      ▌        
+         ▐       ▀▀▀▀▀▀▀▀        ▀▀ ▀▀▀▀▀▀▀▀       ▌        
+         ▐       ▀▀▀▀▀▀▀▀     ▀▀▀ ▀▀▀▀▀▀▀▀▀ ▀      ▌        
+         ▐       ▀▀▀▀▀▀▀▀   ▀▀ ▀▀▀▀▀▀▀▀▀▀▀▀ ▀      ▌        
+         ▐    ▀▀▀▀▀▀▀▀▀▀▀▀▀▀ ▀▀ ▀▀▀ ▀▀ ▀▀ ▀▀▀▀▀    ▌        
+         ▐▀▀▀▀▀▀       ▀▀▀ ▀▀▀▀▀▀      ▀▀    ▀▀▀▀▀▀▌        
+         ▐L───────━───────────«────────────━──────R▌        
+         ▝▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▘        
+  WFMU 91.1 FM                                MP3 128 · US  
+  REWINDING · connecting to WFMU 91.1 FM, 2 of 14           
+  freeform · eclectic · community         BUF ▌▌▌▌▌▌ 4.8 s  
+                                                            
+    0:32:53     ◀◀   ▶    ▌▌   ■    ▶▶     -18 dB   ● MUTE  
+ LISTENING     ▀▀▀▀ ▀▀▀▀ ▀▀▀▀ ▀▀▀▀ ▀▀▀▀    VOLUME           
+▝▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▘
+    space pause   n p station   / find   i info   ? keys

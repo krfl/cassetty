@@ -1,0 +1,25 @@
+---
+source: crates/deck/src/tests/snapshots.rs
+expression: "shot(w, h, |a, b| deck.render_find(&frame, &view, a, b))"
+---
+                                                                                
+                                                                                
+                                                                                
+            ◐══◐  ▶ KEXP 90.3 FM  Khruangbin - Mari…  L ▌▌▌▌▌ R ▌▌▌▌▌           
+                                                                                
+            PICKS   NAME   TAG   COUNTRY   tab        o   MOST PLAYED           
+           ▀▀▀▀▀▀▀ ▀▀▀▀▀▀ ▀▀▀▀▀ ▀▀▀▀▀▀▀▀▀                                       
+            SEEK jazz█                                                          
+            ────────────────────────────────────────────────────────            
+              TSF JAZZ                      FR  MP3 128           ●             
+              Radio Swiss Jazz              CH  MP3 128           ●             
+            ▸ Jazz24                        US  AAC 64            ●             
+              jazz, public radio                                                
+              WBGO Jazz 88.3                US  MP3 128           ●             
+              FIP Jazz                      FR  AAC 192           ●             
+              The Jazz Groove               US  MP3 128           ●             
+              JAZZ.FM91                     CA  MP3 64            ●             
+              Jazz FM                       GB  AAC 48            ●             
+            1-8 of 412                                    PgDn more             
+          ▝▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▘          
+              space pause   n p station   / find   i info   ? keys

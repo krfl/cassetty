@@ -1,0 +1,38 @@
+---
+source: crates/deck/src/tests/snapshots.rs
+expression: "shot(w, h, |a, b| deck.render_keys(&frame, a, b))"
+---
+                                                                                                                        
+  ▗▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▖  
+      cassetty  STEREO STREAM DECK                                               ● STEREO  ● ICY  ● LINK  ● BUFFER      
+   ╎                                                                                                                 ╎  
+  ╎╎                              ▗▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▖                               ╎  
+  ╎╎                              ▐ STARTER PICKS · 1/14                             ▌                              ╎   
+   ╎                       ╭─ KEYS ─────────────────────────────────────── ? or esc closes ─╮                        ╎  
+   ╎      10 7  ⢀⡀ 3  1 0  │                                                                │0 7  5 ⢀⡀  1 0  1          
+       20   ⡀ ⣠⣀⣼⡧⠤⡦⢴⠤⣤⣀⣴⣀⡀│  PLAYING                        FINDING                        │ ⡀ ⣠⣀⣼⠤⢼⡧⢴⠤⣤⣀⣴⣀⡀  2        
+  ╎     ⢠⣀⡤⠖⠻⠉⠈ ⠸⣇      ⠋⠙⠛│   space  play or pause           /      find stations          │⠖⠻⠉⠈ ⠈ ⢸⡇    ⠋⠙⠛⠷⣦⣄ 3      
+       ⠠⠚⠓       ⣿         │   s      stop                    tab    change band            │       ⢸⡇         ⠙⡿⠃      
+                 ⢿⡄        │   n      next station            ↑ ↓    move                   │       ⢸⡇                  
+                 ⢸⡇        │   p      previous station        enter  play                   │       ⢸⡇               ╎  
+   ╎             ⠘⣷        │   + -    volume                  o      sort                   │       ⢸⡇                  
+                  ⣿   VU   │   m      mute                    i      station sheet          │       ⠘⣧  VU           ╎  
+   ╎   L         ▗▄▄▖    PE│   r      retry a lost link       esc    back to the deck       │      ▗▄▄▖    PEAK ●       
+                           │                                                                │                        ╎  
+                           │  DISPLAY                        STATION SHEET                  │                        ╎  
+                           │   F      black or silver         h      open the homepage      │                           
+   ╎         ▀▀      ▀▀    │   ?      this list               y      copy the stream url    │                       ╎   
+         ▀▀  ▀  ▀▀▀  ▀     │   q      quit                    enter  play this station      │                           
+        ▀▀▀ ▀▀▀ ▀▀▀ ▀▀▀ ▀▀▀│                                                                │▀▀ ▀▀▀ ▀▀▀ ▀▀▀ ▀▀▀      ╎  
+        FORMAT  AAC 160 kbp│                                                                │                           
+        Khruangbin - Maria │                                                                │                           
+  ╎     indie · alternative│   ◀◀ ▶▶  step through STARTER PICKS, now 1 of 14               │           kexp.org        
+                           │                                                                │                       ╎   
+       █▀█ █ █ ▀▀█ ▄█  █▀▀ │  Settings live in ~/.config/cassetty/config.toml               │LUME       ⠄⣠⣤⣤⡂⠄          
+       █ █:▀▀█ █▀▀: █  █▀█ │                                                                │8 dB      ⠐⢸⡏ ⠚⣿⠐       ╎  
+       ▀▀▀   ▀ ▀▀▀ ▀▀▀ ▀▀▀ ╰────────────────────────────────────────────────────────────────╯MUTE      ⠈⠨⠻⠿⠿⠫⠈          
+   ╎  LISTENING                       p        spc       spc        s         n                                         
+                                                                                                                        
+  ▝▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▘  
+                                                                                                                        
+                                  space pause   n p station   / find   i info   ? keys

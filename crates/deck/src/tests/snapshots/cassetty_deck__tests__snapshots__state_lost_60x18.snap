@@ -1,0 +1,22 @@
+---
+source: crates/deck/src/tests/snapshots.rs
+expression: "shot(w, h, |a, b| deck.render(&frame, a, b))"
+---
+ cassetty                           ● ST ● ICY ● LINK ● BUF 
+         ▐ STARTER PICKS · 1/14                    ▌        
+         ▐         ▀▀▀▀            ▀▀▀▀▀▀▀▀▀▀      ▌        
+         ▐       ▀▀ ▀▀▀▀▀        ▀▀ ▀▀▀▀▀▀▀▀       ▌        
+         ▐      ▀ ▀▀▀▀▀▀ ▀    ▀▀▀ ▀▀▀▀▀▀▀▀▀▀▀      ▌        
+         ▐      ▀ ▀▀▀▀▀▀ ▀  ▀▀ ▀▀▀▀▀▀▀▀▀▀▀▀ ▀      ▌        
+         ▐    ▀▀▀▀▀▀▀▀ ▀▀▀▀▀ ▀▀ ▀▀▀ ▀▀ ▀▀ ▀▀▀▀▀    ▌        
+         ▐▀▀▀▀▀▀   ▀▀▀▀▀▀▀ ▀▀▀▀▀▀     ▀▀▀▀   ▀▀▀▀▀▀▌        
+         ▐L───────━━━━━━━━━━━━×━━━━━━━━━━━━━──────R▌        
+         ▝▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▘        
+  KEXP 90.3 FM                                AAC 160 · US  
+  LINK LOST · retrying in 4 s · try 2 of 5                  
+  last audio at 0:42:17 · Khruangbin - …  BUF ▌▌▌▌▌▌ 0.0 s  
+                                                            
+    0:42:17     ◀◀   ▶    ▌▌   ■    ▶▶     -18 dB   ● MUTE  
+ LISTENING     ▀▀▀▀ ▀▀▀▀ ▀▀▀▀ ▀▀▀▀ ▀▀▀▀    VOLUME           
+▝▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▘
+       r retry now   n next station   s stop   ? keys

@@ -1,0 +1,22 @@
+---
+source: crates/deck/src/tests/snapshots.rs
+expression: "shot(w, h, |a, b| deck.render(&frame, a, b))"
+---
+ cassetty                           ● ST ● ICY ● LINK ● BUF 
+         ▐ STARTER PICKS · 1/14                    ▌        
+         ▐         ▀▀▀▀            ▀▀▀▀▀▀▀▀▀▀      ▌        
+         ▐       ▀▀ ▀▀▀▀▀        ▀▀ ▀▀▀▀▀▀▀▀       ▌        
+         ▐      ▀ ▀▀▀▀▀▀ ▀    ▀▀▀ ▀▀▀▀▀▀▀▀▀▀▀      ▌        
+         ▐      ▀ ▀▀▀▀▀▀ ▀  ▀▀ ▀▀▀▀▀▀▀▀▀▀▀▀ ▀      ▌        
+         ▐    ▀▀▀▀▀▀▀▀ ▀▀▀▀▀ ▀▀ ▀▀▀ ▀▀ ▀▀ ▀▀▀▀▀    ▌        
+         ▐▀▀▀▀▀▀   ▀▀▀▀▀▀▀ ▀▀▀▀▀▀     ▀▀▀▀   ▀▀▀▀▀▀▌        
+         ▐L───────━━━━━━━━━━━━…━━━━━━━━━━━━━──────R▌        
+         ▝▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▘        
+  KEXP 90.3 FM                                AAC 160 · US  
+  BUFFERING 42% · 1.7 of 4.0 s before it plays              
+  indie · alternative · eclectic · publ…  BUF ▌▌▌▌▌▌ 1.7 s  
+                                                            
+    0:00:00     ◀◀   ▶    ▌▌   ■    ▶▶     -18 dB   ● MUTE  
+ LISTENING     ▀▀▀▀ ▀▀▀▀ ▀▀▀▀ ▀▀▀▀ ▀▀▀▀    VOLUME           
+▝▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▘
+    space play   n p station   / find   i info   ? keys

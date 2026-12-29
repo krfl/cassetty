@@ -1,0 +1,55 @@
+[package]
+name = "cassetty"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.88"
+description = "An internet radio player for the terminal that looks like a portable cassette deck"
+license = "MIT OR Apache-2.0"
+readme = "README.md"
+keywords = ["radio", "tui", "terminal", "audio", "streaming"]
+categories = ["command-line-utilities", "multimedia::audio"]
+
+[dependencies]
+cassetty-deck = { path = "crates/deck", version = "0.1.0" }
+anyhow = "1.0.104"
+clap = { version = "4.6.7", features = ["derive"] }
+cpal = "0.18.2"
+crossterm = "0.29.0"
+dirs = "7.0.0"
+m3u8-rs = "6.0.1"
+mpeg2ts-reader = "0.18.2"
+opus-decoder = "0.1.1"
+ratatui = "0.30.2"
+realfft = "3.5.1"
+rtrb = "0.4.1"
+rubato = "5.0.1"
+rustls = { version = "0.23.46", default-features = false, features = ["ring", "std", "tls12", "logging"] }
+rusty_aac = "2.0.1"
+serde = { version = "1.0.229", features = ["derive"] }
+serde_json = "1.0.154"
+symphonia = { version = "0.6.1", default-features = false, features = ["mp3", "ogg", "vorbis", "flac"] }
+thiserror = "2.0.21"
+toml = "1.1.8"
+unicode-normalization = "0.1.26"
+unicode-width = "0.2.2"
+ureq = "3.5.0"
+webpki-roots = "1.0.11"
+
+[target.'cfg(unix)'.dependencies]
+libc = "0.2.191"
+
+[workspace]
+members = ["crates/deck"]
+
+[dev-dependencies]
+insta = "1.49.0"
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+strip = true
+
+[profile.profiling]
+inherits = "release"
+debug = true
+strip = false

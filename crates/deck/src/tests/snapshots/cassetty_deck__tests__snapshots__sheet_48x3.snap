@@ -1,0 +1,7 @@
+---
+source: crates/deck/src/tests/snapshots.rs
+expression: "shot(w, h, |a, b| deck.render_sheet(&frame, &sheet, a, b))"
+---
+KEXP 90.3 FM                                    
+NOW PLAYING Khruangbin - Maria También · change…
+ICY real titles, lamp green · name "KEXP 90.3 F…

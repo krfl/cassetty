@@ -1,0 +1,22 @@
+---
+source: crates/deck/src/tests/snapshots.rs
+expression: "shot(w, h, |a, b| deck.render(&frame, a, b))"
+---
+ cassetty                           ● ST ● ICY ● LINK ● BUF 
+         ▐ TAG ambient · 6/212                     ▌        
+         ▐         ▀▀▀▀            ▀▀▀▀▀▀▀▀▀▀      ▌        
+         ▐       ▀▀ ▀▀▀▀▀        ▀▀ ▀▀▀▀▀▀▀▀       ▌        
+         ▐      ▀ ▀▀▀▀▀▀ ▀    ▀▀▀ ▀▀▀▀▀▀▀▀▀▀▀      ▌        
+         ▐      ▀ ▀▀▀▀▀▀ ▀  ▀▀ ▀▀▀▀▀▀▀▀▀▀▀▀ ▀      ▌        
+         ▐    ▀▀▀▀▀▀▀▀ ▀▀▀▀▀ ▀▀ ▀▀▀ ▀▀ ▀▀ ▀▀▀▀▀    ▌        
+         ▐▀▀▀▀▀▀   ▀▀▀▀▀▀▀ ▀▀▀▀▀▀     ▀▀▀▀   ▀▀▀▀▀▀▌        
+         ▐L───────━━━━━━━━━━━━▶━━━━━━━━━━━━━──────R▌        
+         ▝▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▘        
+  KEXP 90.3 FM                                AAC 160 · US  
+  no track info                                             
+  the stream sends "nocturnedrone.examp…  BUF ▌▌▌▌▌▌ 6.2 s  
+                                                            
+    0:42:17     ◀◀   ▶    ▌▌   ■    ▶▶     -18 dB   ● MUTE  
+ LISTENING     ▀▀▀▀ ▀▀▀▀ ▀▀▀▀ ▀▀▀▀ ▀▀▀▀    VOLUME           
+▝▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▘
+    space pause   n p station   / find   i info   ? keys

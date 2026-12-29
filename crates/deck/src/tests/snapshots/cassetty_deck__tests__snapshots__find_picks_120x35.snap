@@ -1,0 +1,35 @@
+---
+source: crates/deck/src/tests/snapshots.rs
+expression: "shot(w, h, |a, b| deck.render_find(&frame, &view, a, b))"
+---
+                                                                                                                        
+                                                                                                                        
+                                                                                                                        
+            ▗▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▖            
+                 ◐══◐  ▶ KEXP 90.3 FM  Khruangbin - Maria También                  L ▌▌▌▌▌▌▌▌ R ▌▌▌▌▌▌▌▌  ╎             
+             ╎                                                                                            ╎             
+            ╎╎   PICKS   NAME   TAG   COUNTRY   tab                             o SORT  OUR ORDER                       
+            ╎╎  ▀▀▀▀▀▀▀ ▀▀▀▀▀▀ ▀▀▀▀▀ ▀▀▀▀▀▀▀▀▀                                                                          
+             ╎   SEEK █ type to search about 50,000 stations             14 starter picks, chosen by us   ╎             
+             ╎   ──────────────────────────────────────────────────────────────────────────────────────                 
+                   STATION                     ABOUT                                   CC  FORMAT  ICY                  
+            ╎    ▶ KEXP 90.3 FM                Seattle. Indie and everything near it   US  AAC 160  ●                   
+                   WFMU 91.1 FM                Jersey City freeform, no format at all  US  MP3 128  ●                   
+                   Radio Paradise Main Mix     Hand-picked rock, world and electronic  US  AAC 320  ●      ╎            
+                 ▸ Radio Paradise Mellow Mix   The quieter side of Radio Paradise      US  AAC 320  ●                   
+             ╎     FIP                         Paris. Jazz to electro inside an hour   FR  AAC 192  ○                   
+                   FIP Jazz                    FIP's jazz channel, no talk             FR  AAC 192  ○                   
+             ╎     NTS 1                       London. Live shows and guest hosts      GB  MP3 256  ●                   
+                   NTS 2                       The second NTS channel, often stranger  GB  MP3 256  ●                   
+                   KCRW Eclectic 24            Santa Monica music mix, all day         US  MP3 192  ●                   
+                   WBGO Jazz 88.3              Newark public radio, jazz all day       US  MP3 128  ●                   
+             ╎     dublab                      Los Angeles. Future roots radio         US  MP3 192  ●      ╎            
+                   Worldwide FM                Jazz, soul and club music from London   GB  MP3 320  ●                   
+                   Radio Swiss Jazz            Basel. Jazz with very little talk       CH  MP3 128  ●                   
+                   Nightride FM                Synthwave and retrowave, all night          MP3 320  ●      ╎            
+                 ──────────────────────────────────────────────────────────────────────────────────────                 
+            ╎    ▶ playing   ○ sends no track titles           enter plays it and goes back to the deck   ╎╎            
+                                                                                                           ╎            
+            ▝▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▘            
+                                                                                                                        
+                                  space pause   n p station   / find   i info   ? keys

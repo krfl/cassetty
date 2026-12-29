@@ -1,0 +1,7 @@
+---
+source: crates/deck/src/tests/snapshots.rs
+expression: "shot(w, h, |a, b| deck.render(&frame, a, b))"
+---
+ ◐══◐  … KEXP 90.3 FM                    0:00:00
+         Khruangbin - Maria También             
+         L──────━╼━━━━━━━━━━…━━━━━━━━━━━╾━─────R

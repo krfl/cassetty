@@ -1,0 +1,15 @@
+[package]
+name = "cassetty-deck"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.88"
+description = "The portable deck renderer for cassetty: cells, colours and widgets, no audio or network"
+license = "MIT OR Apache-2.0"
+
+[dependencies]
+ratatui = "0.30.2"
+unicode-normalization = "0.1.26"
+unicode-width = "0.2.2"
+
+[dev-dependencies]
+insta = "1.49.0"

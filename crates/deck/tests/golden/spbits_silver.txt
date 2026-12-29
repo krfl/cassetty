@@ -1,0 +1,7 @@
+  ◐══◐    ◓══◓    ◑══◑    ◒══◒      ● STEREO  ● LINK  ● BUFFER  ● ICY   
+                                                                        
+ L───━──╼━━━━━━━━━━━━▶━━━━━━━━━━━━━━━━─━─R  left -4 VU, right +1 VU     
+                                                                        
+  ◀◀     ▶    ▌▌     ■    ▶▶        VOLUME      ⠄⣠⣤⣤⡂⠄                  
+ ▀▀▀▀▀ ▀▀▀▀▀ ▀▀▀▀▀ ▀▀▀▀▀ ▀▀▀▀▀      -18 dB     ⠐⢸⡏ ⠚⣿⠐   knob at -18 dB 
+   p    spc   spc    s     n        ● MUTE     ⠈⠨⠻⠿⠿⠫⠈                  
